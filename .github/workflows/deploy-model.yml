@@ -81,6 +81,11 @@ jobs:
           path: artifacts/deployment/v${{ inputs.model_version }}/manifest.json
           retention-days: 7
 
+      - name: Install application dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+
       - name: Deploy serverless endpoint
         id: deploy
         env:
@@ -93,6 +98,12 @@ jobs:
           MODEL_VERSION: ${{ inputs.model_version }}
         run: |
           bash scripts/test_endpoint.sh "$MODEL_VERSION"
+
+      - name: Test integrated application
+        env:
+          MODEL_VERSION: ${{ inputs.model_version }}
+        run: |
+          bash scripts/test_application.sh "$MODEL_VERSION"
 
       - name: Clean up AWS resources
         if: ${{ always() && steps.deploy.outcome != 'skipped' }}

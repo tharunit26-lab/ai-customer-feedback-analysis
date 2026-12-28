@@ -54,6 +54,18 @@
           "iam:PassedToService": "sagemaker.amazonaws.com"
         }
       }
+    },
+    {
+      "Sid": "InvokeReviewFoundationModel",
+      "Effect": "Allow",
+      "Action": "bedrock:InvokeModel",
+      "Resource": "arn:aws:bedrock:us-east-1::foundation-model/amazon.nova-micro-v1:0"
+    },
+    {
+      "Sid": "ApplyReviewGuardrail",
+      "Effect": "Allow",
+      "Action": "bedrock:ApplyGuardrail",
+      "Resource": "arn:aws:bedrock:us-east-1:362223162420:guardrail/eqht6z98oojm"
     }
   ]
 }
