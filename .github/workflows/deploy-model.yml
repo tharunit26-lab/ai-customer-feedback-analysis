@@ -26,15 +26,34 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Debug OIDC claims
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const token = await core.getIDToken('sts.amazonaws.com');
+            const claims = JSON.parse(
+              Buffer.from(token.split('.')[1], 'base64url').toString()
+            );
+            console.log(JSON.stringify({
+              sub: claims.sub,
+              aud: claims.aud,
+              iss: claims.iss,
+              repository: claims.repository,
+              ref: claims.ref,
+              event_name: claims.event_name
+            }, null, 2));
+
       - name: Authenticate with AWS
         uses: aws-actions/configure-aws-credentials@v4
         with:
           role-to-assume: arn:aws:iam::362223162420:role/ReviewAnalysisGitHubDeployRole
           aws-region: us-east-1
-          allowed-account-ids: "362223162420"
+          retry-max-attempts: 2
 
       - name: Verify AWS identity
-        run: aws sts get-caller-identity
+        run: |
+          aws sts get-caller-identity
+          test "$(aws sts get-caller-identity --query Account --output text)" = "$AWS_ACCOUNT_ID" 
 
       - name: Verify model approval
         env:
