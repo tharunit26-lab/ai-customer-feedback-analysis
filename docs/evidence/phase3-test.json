@@ -1,0 +1,17 @@
+{
+  "data_sha256": "a71a65bc4be82259bc7a380df904c4515d76a23152c20bcda4912e0d30ae224b",
+  "gate_dataset": "validation",
+  "metrics": {
+    "accuracy": 0.7333333333333333,
+    "macro_f1": 0.7339585018529317
+  },
+  "model_sha256": "2d74e338ae6398aeb9a828f9b81a4fe59bfd989b2939b301a58d8978ad10512f",
+  "registration_eligible": null,
+  "rows": 90,
+  "sklearn_version": "1.7.2",
+  "split": "test",
+  "thresholds": {
+    "accuracy": 0.8,
+    "macro_f1": 0.8
+  }
+}

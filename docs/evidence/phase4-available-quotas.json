@@ -1,0 +1,147 @@
+[
+    [
+        "ml.g7.12xlarge for training job usage",
+        1.0,
+        "L-040D0B77"
+    ],
+    [
+        "ml.g5.12xlarge for training job usage",
+        1.0,
+        "L-C6383286"
+    ],
+    [
+        "ml.g6.2xlarge for training job usage",
+        1.0,
+        "L-A1025C0C"
+    ],
+    [
+        "ml.g6e.12xlarge for training job usage",
+        1.0,
+        "L-F70A2467"
+    ],
+    [
+        "ml.g6.4xlarge for training job usage",
+        1.0,
+        "L-07B51BA0"
+    ],
+    [
+        "ml.g7e.2xlarge for training job usage",
+        1.0,
+        "L-4BCBE0A9"
+    ],
+    [
+        "ml.g5.2xlarge for training job usage",
+        1.0,
+        "L-2D6DEB3C"
+    ],
+    [
+        "ml.g7.8xlarge for training job usage",
+        1.0,
+        "L-6A1D833C"
+    ],
+    [
+        "ml.g7e.12xlarge for training job usage",
+        1.0,
+        "L-99850E94"
+    ],
+    [
+        "ml.g6e.xlarge for training job usage",
+        1.0,
+        "L-1E3225F6"
+    ],
+    [
+        "ml.g6.xlarge for training job usage",
+        1.0,
+        "L-56AE9D73"
+    ],
+    [
+        "ml.g6e.8xlarge for training job usage",
+        1.0,
+        "L-812CA1D8"
+    ],
+    [
+        "ml.g6.12xlarge for training job usage",
+        1.0,
+        "L-50B5B169"
+    ],
+    [
+        "ml.g6e.16xlarge for training job usage",
+        1.0,
+        "L-68515813"
+    ],
+    [
+        "ml.t3.medium for processing job usage",
+        4.0,
+        "L-0CE343FE"
+    ],
+    [
+        "ml.g7e.8xlarge for training job usage",
+        1.0,
+        "L-64ACD16E"
+    ],
+    [
+        "ml.t3.xlarge for processing job usage",
+        2.0,
+        "L-DABA7ED5"
+    ],
+    [
+        "ml.g6e.2xlarge for training job usage",
+        1.0,
+        "L-D1AFBF6F"
+    ],
+    [
+        "ml.g6e.4xlarge for training job usage",
+        1.0,
+        "L-945D83D8"
+    ],
+    [
+        "ml.g5.4xlarge for training job usage",
+        1.0,
+        "L-FE869B40"
+    ],
+    [
+        "ml.g6.16xlarge for training job usage",
+        1.0,
+        "L-C8B8462D"
+    ],
+    [
+        "ml.g5.xlarge for training job usage",
+        1.0,
+        "L-B6D80D9C"
+    ],
+    [
+        "ml.g7.2xlarge for training job usage",
+        1.0,
+        "L-AA009456"
+    ],
+    [
+        "ml.g7e.4xlarge for training job usage",
+        1.0,
+        "L-086A0843"
+    ],
+    [
+        "ml.g5.16xlarge for training job usage",
+        1.0,
+        "L-9FAC65F7"
+    ],
+    [
+        "ml.g6.8xlarge for training job usage",
+        1.0,
+        "L-FB830EC3"
+    ],
+    [
+        "ml.g5.8xlarge for training job usage",
+        1.0,
+        "L-43F5FC95"
+    ],
+    [
+        "ml.t3.large for processing job usage",
+        4.0,
+        "L-C076FA77"
+    ],
+    [
+        "ml.g7.4xlarge for training job usage",
+        1.0,
+        "L-B2708489"
+    ]
+]

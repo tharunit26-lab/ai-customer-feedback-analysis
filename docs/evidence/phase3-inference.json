@@ -1,0 +1,14 @@
+[
+  {
+    "review_text": "The shirt feels soft and comfortable, and the stitching has held up well.",
+    "prediction": "Positive"
+  },
+  {
+    "review_text": "The headphones stopped working after two days and the cable is broken.",
+    "prediction": "Negative"
+  },
+  {
+    "review_text": "The bottle has a screw cap and holds seven hundred millilitres.",
+    "prediction": "Neutral"
+  }
+]

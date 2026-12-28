@@ -1,0 +1,111 @@
+{
+  "dataset": {
+    "category": {
+      "clothing": 120,
+      "electronics": 120,
+      "furniture": 120,
+      "household appliances": 120,
+      "sports accessories": 120
+    },
+    "rows": 600,
+    "sentiment": {
+      "Negative": 200,
+      "Neutral": 200,
+      "Positive": 200
+    },
+    "word_count": {
+      "max": 27,
+      "mean": 16.84,
+      "min": 8
+    }
+  },
+  "leakage": {
+    "cross_split_near_duplicate_pairs": 0,
+    "groups": 100,
+    "near_duplicate_pairs": 300
+  },
+  "output_sha256": {
+    "test": "a71a65bc4be82259bc7a380df904c4515d76a23152c20bcda4912e0d30ae224b",
+    "train": "1024a323d965a2709716ce200772ccaf2e7068ca0ca8e9df22053aa28d4707f4",
+    "validation": "a6310287f60c551fea1ba3d656c6c2411fbd5ada91cafad2d48adbd71adfa282"
+  },
+  "preprocessing": {
+    "duplicate_reviews": 0,
+    "input_rows": 600,
+    "invalid_category": 0,
+    "invalid_sentiment": 0,
+    "missing_values": 0,
+    "normalised_rows": 0,
+    "output_rows": 600
+  },
+  "seed": 42,
+  "similarity_rules": {
+    "character_ratio": 0.9,
+    "containment_min_tokens": 6,
+    "token_containment": 0.9,
+    "token_jaccard": 0.75
+  },
+  "source_sha256": "4ee4df53959f8ad4d6b0300fb781d5ebb35dfb0c552bd09866ff3e7e96326061",
+  "splits": {
+    "test": {
+      "category": {
+        "clothing": 18,
+        "electronics": 18,
+        "furniture": 18,
+        "household appliances": 18,
+        "sports accessories": 18
+      },
+      "rows": 90,
+      "sentiment": {
+        "Negative": 30,
+        "Neutral": 30,
+        "Positive": 30
+      },
+      "word_count": {
+        "max": 25,
+        "mean": 16.83,
+        "min": 10
+      }
+    },
+    "train": {
+      "category": {
+        "clothing": 84,
+        "electronics": 84,
+        "furniture": 84,
+        "household appliances": 84,
+        "sports accessories": 84
+      },
+      "rows": 420,
+      "sentiment": {
+        "Negative": 140,
+        "Neutral": 140,
+        "Positive": 140
+      },
+      "word_count": {
+        "max": 27,
+        "mean": 16.76,
+        "min": 8
+      }
+    },
+    "validation": {
+      "category": {
+        "clothing": 18,
+        "electronics": 18,
+        "furniture": 18,
+        "household appliances": 18,
+        "sports accessories": 18
+      },
+      "rows": 90,
+      "sentiment": {
+        "Negative": 30,
+        "Neutral": 30,
+        "Positive": 30
+      },
+      "word_count": {
+        "max": 26,
+        "mean": 17.21,
+        "min": 9
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "training": {
+    "Id": "e7251250dc1543b19f210aca2c70e303k7vLgpLQ",
+    "QuotaCode": "L-611FA074",
+    "DesiredValue": 1.0,
+    "Status": "PENDING"
+  },
+  "processing": {
+    "Id": "ae5de14357dc403cba71bc53cbabd1511GLjd1ql",
+    "QuotaCode": "L-0307F515",
+    "DesiredValue": 1.0,
+    "Status": "PENDING"
+  }
+}

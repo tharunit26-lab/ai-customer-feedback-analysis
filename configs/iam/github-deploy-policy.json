@@ -1,0 +1,59 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ReadRegisteredModels",
+      "Effect": "Allow",
+      "Action": [
+        "sagemaker:DescribeModelPackage"
+      ],
+      "Resource": "arn:aws:sagemaker:us-east-1:362223162420:model-package/review-sentiment/*"
+    },
+    {
+      "Sid": "DeployModels",
+      "Effect": "Allow",
+      "Action": [
+        "sagemaker:CreateModel",
+        "sagemaker:DescribeModel",
+        "sagemaker:DeleteModel",
+        "sagemaker:CreateEndpointConfig",
+        "sagemaker:DescribeEndpointConfig",
+        "sagemaker:DeleteEndpointConfig",
+        "sagemaker:CreateEndpoint",
+        "sagemaker:DescribeEndpoint",
+        "sagemaker:UpdateEndpoint",
+        "sagemaker:DeleteEndpoint",
+        "sagemaker:InvokeEndpoint",
+        "sagemaker:AddTags"
+      ],
+      "Resource": [
+        "arn:aws:sagemaker:us-east-1:362223162420:model/review-sentiment-*",
+        "arn:aws:sagemaker:us-east-1:362223162420:endpoint-config/review-sentiment-*",
+        "arn:aws:sagemaker:us-east-1:362223162420:endpoint/review-sentiment-*"
+      ]
+    },
+    {
+      "Sid": "ReadModelArtifacts",
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::ai-review-analysis-362223162420-us-east-1/review-analysis/*"
+    },
+    {
+      "Sid": "WriteDeploymentArtifacts",
+      "Effect": "Allow",
+      "Action": "s3:PutObject",
+      "Resource": "arn:aws:s3:::ai-review-analysis-362223162420-us-east-1/review-analysis/deployment/*"
+    },
+    {
+      "Sid": "PassExecutionRole",
+      "Effect": "Allow",
+      "Action": "iam:PassRole",
+      "Resource": "arn:aws:iam::362223162420:role/ReviewAnalysisSageMakerRole",
+      "Condition": {
+        "StringEquals": {
+          "iam:PassedToService": "sagemaker.amazonaws.com"
+        }
+      }
+    }
+  ]
+}

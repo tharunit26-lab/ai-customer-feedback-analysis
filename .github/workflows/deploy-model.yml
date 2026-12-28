@@ -1,0 +1,62 @@
+name: Deploy Sentiment Model
+
+on:
+  workflow_dispatch:
+    inputs:
+      model_version:
+        description: Registered model version
+        required: true
+        default: "1"
+        type: string
+
+permissions:
+  id-token: write
+  contents: read
+
+env:
+  AWS_REGION: us-east-1
+  AWS_ACCOUNT_ID: "362223162420"
+  MODEL_GROUP: review-sentiment
+
+jobs:
+  verify-model:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Authenticate with AWS
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::362223162420:role/ReviewAnalysisGitHubDeployRole
+          aws-region: us-east-1
+          allowed-account-ids: "362223162420"
+
+      - name: Verify AWS identity
+        run: aws sts get-caller-identity
+
+      - name: Verify model approval
+        env:
+          MODEL_VERSION: ${{ inputs.model_version }}
+        run: |
+          set -euo pipefail
+
+          [[ "$MODEL_VERSION" =~ ^[1-9][0-9]*$ ]]
+
+          MODEL_ARN="arn:aws:sagemaker:${AWS_REGION}:${AWS_ACCOUNT_ID}:model-package/${MODEL_GROUP}/${MODEL_VERSION}"
+
+          STATUS=$(aws sagemaker describe-model-package \
+            --model-package-name "$MODEL_ARN" \
+            --query ModelApprovalStatus \
+            --output text)
+
+          echo "Model version: $MODEL_VERSION"
+          echo "Approval status: $STATUS"
+
+          if [ "$STATUS" != "Approved" ]; then
+            echo "Deployment blocked: Model is not approved."
+            exit 1
+          fi
+
+          echo "Model approval verification passed."

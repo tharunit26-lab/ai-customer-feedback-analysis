@@ -1,0 +1,601 @@
+review_id,product_category,review_text,sentiment
+R0001,clothing,"The hoodie still looks tidy, with no fading or loose threads after washing.",Positive
+R0002,sports accessories,I use the bicycle lights on evening rides around town. The bicycle light set includes a white front lamp and a red rear lamp.,Neutral
+R0003,sports accessories,The roller covering stays in place and gives a controlled movement on the mat.,Positive
+R0004,furniture,The chair has five wheels and a lever below the right side of the seat.,Neutral
+R0005,electronics,The headphones have separate buttons for volume and a cable for wired listening.,Neutral
+R0006,furniture,The office chair supports my lower back well and feels comfortable through the afternoon.,Positive
+R0007,household appliances,The blender lid leaks whenever I blend a normal serving.,Negative
+R0008,household appliances,The toaster lever refuses to stay down unless I hold it in place. The toaster stays on a narrow section of our counter.,Negative
+R0009,household appliances,I remove the processor bowl for cleaning after each meal. The processor will only start when its lid is locked into position.,Neutral
+R0010,household appliances,The mixer has five speed positions and a separate button to release the beaters.,Neutral
+R0011,sports accessories,I air the gloves out after each gym visit. The gloves have fabric panels on the back and padded sections on the palms.,Neutral
+R0012,electronics,"Both devices work steadily through the USB hub, with no unexpected disconnects.",Positive
+R0013,electronics,"The keyboard feet wobble, so the whole board rocks while I type.",Negative
+R0014,furniture,The bookshelf shelves bowed under a modest row of paperbacks.,Negative
+R0015,clothing,The belt has a brushed metal buckle and five adjustment holes.,Neutral
+R0016,electronics,The hub's sockets still grip firmly after months of connecting and unplugging cables.,Positive
+R0017,sports accessories,"I roll up the yoga mat after each class. The mat edges keep curling up, interrupting my exercises.",Negative
+R0018,household appliances,The blender leaves large pieces of fruit even after several blending cycles. I bought the blender mainly for fruit smoothies.,Negative
+R0019,sports accessories,"The wide bottle opening makes cleaning easy, with no lingering smell.",Positive
+R0020,electronics,"I carry the charging cable in a small work bag. Repeated coiling has not damaged this cable, and both plugs still fit securely.",Positive
+R0021,electronics,I carry the charging cable in a small work bag. A reusable strap is attached to the cable for keeping it coiled in a bag.,Neutral
+R0022,sports accessories,The glove stitching came apart along the palm after a few sessions.,Negative
+R0023,sports accessories,The skipping rope length can be adjusted inside the handles. I use the skipping rope on a paved area outside.,Neutral
+R0024,clothing,The skirt falls below my knees and has a zip at the side.,Neutral
+R0025,furniture,"The desk wobbles with every pen stroke, making study sessions annoying.",Negative
+R0026,household appliances,The rice cooker includes a measuring cup and a plastic serving spoon. I use the rice cooker for small family meals.,Neutral
+R0027,electronics,The power bank gets uncomfortably hot and repeatedly stops charging.,Negative
+R0028,electronics,The keyboard offers two tilt positions; I leave it on the lower setting.,Neutral
+R0029,clothing,The jeans pinch behind my knees whenever I sit down. I bought these jeans for everyday wear around town.,Negative
+R0030,furniture,The bedside cabinet has one drawer above an open storage compartment.,Neutral
+R0031,household appliances,The kettle holds one and a half litres and has a visible water gauge.,Neutral
+R0032,household appliances,"I use this kettle to make tea several times a day. The kettle switches off before the water boils, so I have to restart it.",Negative
+R0033,sports accessories,I detach the bicycle lights when leaving the bike outside. The light mounts release easily but stay firmly attached while riding.,Positive
+R0034,sports accessories,The gym towel barely absorbs moisture and leaves my skin feeling wet.,Negative
+R0035,electronics,I use the webcam microphone for a weekly online class. My classmates can hear me clearly without my having to lean towards the webcam.,Positive
+R0036,electronics,The monitor light has three colour settings and a touch control on its end. I fitted the monitor light above my home office screen.,Neutral
+R0037,electronics,My monitor has a fairly narrow top edge. The monitor light slips forward every time I try to adjust it.,Negative
+R0038,household appliances,I remove the processor bowl for cleaning after each meal. The processor bowl latch is difficult to engage and keeps stopping the motor.,Negative
+R0039,clothing,These jeans allow plenty of movement while still fitting neatly at the waist. I bought these jeans for everyday wear around town.,Positive
+R0040,household appliances,The vacuum has a washable filter and a transparent dust container. I carry the vacuum between two floors of the house.,Neutral
+R0041,clothing,The rain jacket kept my clothes dry without feeling heavy on my shoulders.,Positive
+R0042,clothing,The jeans have five pockets and a straight cut from the knee down.,Neutral
+R0043,household appliances,The sandwich maker leaves the centre cold while burning the edges. We use the sandwich maker for quick lunches.,Negative
+R0044,household appliances,The blender turns frozen fruit into a smooth drink without leaving chunks.,Positive
+R0045,sports accessories,The towel is made from microfibre and has stitched edges on all four sides. The towel is washed after each training session.,Neutral
+R0046,sports accessories,"I rinse the goggles after each visit to the pool. The goggle lenses fog almost immediately, making it hard to see the lane.",Negative
+R0047,household appliances,Our kettle is poured into both mugs and a small teapot. The kettle spout dribbles hot water onto the counter whenever I pour.,Negative
+R0048,household appliances,The vacuum container spills dust everywhere when I try to empty it.,Negative
+R0049,clothing,"I wore this cotton shirt during a warm afternoon outdoors. This shirt has a chest pocket, short sleeves and a straight hem.",Neutral
+R0050,electronics,The webcam keeps faces sharp even in our rather dim living room.,Positive
+R0051,clothing,"One sandal buckle broke during ordinary wear, making the pair unusable.",Negative
+R0052,electronics,This monitor light casts a glare across the display that makes reading harder. I fitted the monitor light above my home office screen.,Negative
+R0053,sports accessories,I detach the bicycle lights when leaving the bike outside. Both bicycle lights charge through covered USB sockets on their undersides.,Neutral
+R0054,household appliances,"The fan base feels secure, and its head adjusts without slipping. The fan stands beside a chair in the living room.",Positive
+R0055,sports accessories,The bands stay flat during use and do not pinch my skin. I pack the resistance bands in a small gym bag.,Positive
+R0056,electronics,The webcam clips onto the monitor and has a sliding privacy cover. Our webcam is mounted above a monitor for family calls.,Neutral
+R0057,clothing,I use this sweater in an office with air conditioning. The sweater's fibres make my arms itch even over a thin shirt.,Negative
+R0058,household appliances,The iron's water tank is filled through a small flap near the handle.,Neutral
+R0059,clothing,The socks reach just above my ankles and have a seam across the toes.,Neutral
+R0060,clothing,The scarf is long enough to wrap twice and has short fringes at both ends. I bought a scarf for chilly mornings on the platform.,Neutral
+R0061,furniture,"I put the bedside cabinet together on my own. The bedside cabinet panels did not align, leaving a visible gap along one side.",Negative
+R0062,electronics,The e-reader freezes between chapters and keeps forgetting my place.,Negative
+R0063,clothing,The sweater takes overnight to dry on the flat rack I use.,Neutral
+R0064,household appliances,The toaster crumb tray slides out easily and makes cleanup quick.,Positive
+R0065,electronics,I tried the power bank with the cable supplied in the box. The power bank gets uncomfortably hot and repeatedly stops charging.,Negative
+R0066,furniture,The ottoman fabric started fraying along the lid within a week.,Negative
+R0067,sports accessories,The running belt zip jammed on its first outing and trapped my phone.,Negative
+R0068,sports accessories,"The mat edges keep curling up, interrupting my exercises.",Negative
+R0069,furniture,The office chair has adjustable height and fixed armrests.,Neutral
+R0070,electronics,The hub provides four USB sockets along one edge and a short connecting lead. I use a USB hub to connect a mouse and an external drive.,Neutral
+R0071,electronics,"Charging starts straight away, and the power bank stays comfortably cool.",Positive
+R0072,sports accessories,I carry this gym towel for workouts and changing afterwards. The gym towel folds into a small pouch and has a hanging loop.,Neutral
+R0073,clothing,The rain jacket has a detachable hood and two zipped pockets.,Neutral
+R0074,sports accessories,The resistance band set contains three colour-coded strengths.,Neutral
+R0075,furniture,The coat stand has six hooks at two different heights.,Neutral
+R0076,clothing,The sandal straps left painful marks after a short walk.,Negative
+R0077,household appliances,"The mixer speed changes smoothly, so ingredients stay in the bowl. The hand mixer is used in a fairly deep mixing bowl.",Positive
+R0078,household appliances,The vacuum container spills dust everywhere when I try to empty it. I carry the vacuum between two floors of the house.,Negative
+R0079,electronics,This speaker can connect over Bluetooth or through its auxiliary socket. I take the portable speaker outside while gardening.,Neutral
+R0080,electronics,"Both devices work steadily through the USB hub, with no unexpected disconnects. I use a USB hub to connect a mouse and an external drive.",Positive
+R0081,household appliances,This iron is used for cotton work shirts. The iron drags on cotton and leaves creases after several passes.,Negative
+R0082,sports accessories,The skipping rope grips become slippery almost as soon as I start sweating.,Negative
+R0083,electronics,Two sockets on the USB hub have become loose after only a few days.,Negative
+R0084,clothing,The shirt's stiff fabric rubs my neck and makes it unpleasant to wear.,Negative
+R0085,clothing,The hoodie sheds fluff over everything and feels rough inside.,Negative
+R0086,clothing,The scarf is long enough to wrap twice and has short fringes at both ends.,Neutral
+R0087,clothing,These sandals are for short trips to the shops. The sandals have adjustable heel straps and an open toe design.,Neutral
+R0088,furniture,The ottoman has a fabric outer cover and a dark lining inside. The ottoman sits beside the sofa where we rest our feet.,Neutral
+R0089,household appliances,The mixer combines thick batter smoothly without straining my wrist. I use the hand mixer for small batches of cake batter.,Positive
+R0090,clothing,The sandals close with buckles rather than hook-and-loop straps.,Neutral
+R0091,furniture,The chair stands on a tiled floor in my study. The chair slowly sinks whenever I sit on it and will not hold its height.,Negative
+R0092,clothing,The scarf is worn over a dark wool coat. The scarf leaves a layer of loose fibres across my coat every time.,Negative
+R0093,sports accessories,The foam roller is shorter than my mat is wide and weighs less than a kilogram.,Neutral
+R0094,sports accessories,The gym towel absorbs sweat quickly and feels gentle on my face.,Positive
+R0095,electronics,"The webcam microphone is built in, with no separate volume dial on the housing.",Neutral
+R0096,clothing,The shirt shrank so much in the first wash that I cannot button it comfortably.,Negative
+R0097,sports accessories,"I rinse the goggles after each visit to the pool. The lenses remain clear during my swim, with very little fogging.",Positive
+R0098,furniture,This bedside cabinet holds a lamp and some reading material. The bedside cabinet has one drawer above an open storage compartment.,Neutral
+R0099,electronics,The compact mouse fits my hand well and leaves room for a notebook.,Positive
+R0100,furniture,The office chair's seat becomes painfully hard after an hour.,Negative
+R0101,furniture,We hang bags as well as coats on the stand. The coat stand hooks have smooth ends that do not snag fabric.,Positive
+R0102,furniture,"The desk instructions were clear, and every screw lined up on the first attempt. I assembled the desk with the tools included in the box.",Positive
+R0103,household appliances,The fan has three speed buttons and a separate oscillation control.,Neutral
+R0104,sports accessories,The training gloves have open fingertips and straps around the wrists. These training gloves are used for light weight sessions.,Neutral
+R0105,clothing,The shirt's care label specifies a cool wash and line drying.,Neutral
+R0106,sports accessories,The gloves cushion my palms well and help me keep a secure grip.,Positive
+R0107,household appliances,The vacuum cleaner is used on rugs in our living room. The vacuum leaves most of the crumbs behind even on its highest setting.,Negative
+R0108,clothing,The sweater dried evenly and retained its original fit.,Positive
+R0109,furniture,The shoe rack keeps several pairs organised without taking up much floor space.,Positive
+R0110,furniture,The shoe rack connectors cracked during assembly despite gentle pressure.,Negative
+R0111,clothing,The sweater provides just enough warmth and feels soft around the cuffs.,Positive
+R0112,sports accessories,The running belt has a reflective strip stitched along the pocket opening. I use the belt during short runs before work.,Neutral
+R0113,clothing,The shirt has been through several normal wash cycles. The shirt shrank so much in the first wash that I cannot button it comfortably.,Negative
+R0114,household appliances,The iron delivers steady steam without leaving wet spots on clothes.,Positive
+R0115,household appliances,"The vacuum is easy to carry, and emptying its container is straightforward.",Positive
+R0116,household appliances,The sandwich maker seals the edges neatly and heats the filling evenly. We use the sandwich maker for quick lunches.,Positive
+R0117,electronics,The charging cable is two metres long and has a braided outer covering. This charging cable stays beside the sofa.,Neutral
+R0118,electronics,The mouse has two side buttons and uses one replaceable battery. I bought a mouse for editing spreadsheets at home.,Neutral
+R0119,furniture,We chose a storage ottoman for spare blankets. The ottoman lid sags when used as a seat and feels poorly supported.,Negative
+R0120,sports accessories,The resistance bands roll into tight cords and pinch my legs. I pack the resistance bands in a small gym bag.,Negative
+R0121,electronics,The mouse wheel squeaks on every turn and sometimes scrolls backwards.,Negative
+R0122,furniture,"The bookshelf has four shelves, two of which can be repositioned.",Neutral
+R0123,furniture,We chose a storage ottoman for spare blankets. The ottoman holds our blankets neatly and provides a comfortable extra seat.,Positive
+R0124,furniture,The bookshelf holds our books without sagging and feels reassuringly solid.,Positive
+R0125,electronics,The speaker reconnects to my phone immediately each time I go outside.,Positive
+R0126,sports accessories,The bands come in a drawstring pouch with a printed exercise guide.,Neutral
+R0127,clothing,The jacket goes in my backpack when the weather changes. The jacket zip catches the lining so often that getting it closed is a struggle.,Negative
+R0128,clothing,The belt surface remains smooth and the stitching has stayed intact. I have worn the belt daily for several weeks.,Positive
+R0129,furniture,I use the office chair for several hours of remote work. The office chair's seat becomes painfully hard after an hour.,Negative
+R0130,clothing,The sweater has a round neck and ribbed cuffs with no pockets.,Neutral
+R0131,sports accessories,The mat has a textured surface on one side and a smoother underside.,Neutral
+R0132,household appliances,We make toast for breakfast most mornings. The toaster burns one side of the bread while leaving the other almost pale.,Negative
+R0133,electronics,I loaded several long books onto the e-reader for a holiday. Books are organised by title or author on this e-reader's home screen.,Neutral
+R0134,sports accessories,This running belt carries my phone and a small key. The running belt has one zipped pocket and an adjustable elastic strap.,Neutral
+R0135,sports accessories,The rope handles remain comfortable even when my hands get sweaty. My skipping sessions usually last about fifteen minutes.,Positive
+R0136,electronics,The e-reader has a bright patch across the screen that distracts me on every page. I read on this e-reader for about an hour before bed.,Negative
+R0137,household appliances,I fill the iron from a jug before using it. The iron delivers steady steam without leaving wet spots on clothes.,Positive
+R0138,sports accessories,"The running belt stays snug without bouncing, even at a faster pace.",Positive
+R0139,furniture,The shoe rack connectors cracked during assembly despite gentle pressure. I assembled the shoe rack before putting it by the door.,Negative
+R0140,clothing,I bought this skirt for walks and casual outings. The skirt lining twists around my legs and makes walking uncomfortable.,Negative
+R0141,sports accessories,I carry this gym towel for workouts and changing afterwards. The gym towel barely absorbs moisture and leaves my skin feeling wet.,Negative
+R0142,clothing,"The belt can be shortened at the buckle, although I have left its length unchanged.",Neutral
+R0143,electronics,Our small speaker fills the kitchen with clear sound without rattling on the shelf.,Positive
+R0144,clothing,I followed the sweater's hand-washing instructions. After one careful wash the sweater stretched unevenly and hangs crookedly.,Negative
+R0145,clothing,Two socks developed holes at the toes before the end of the week.,Negative
+R0146,sports accessories,This running belt carries my phone and a small key. The running belt rides up and bounces against me throughout a jog.,Negative
+R0147,sports accessories,These resistance bands are used for light exercises at home. The bands stretch smoothly and provide consistent resistance through each movement.,Positive
+R0148,furniture,We chose a storage ottoman for spare blankets. The ottoman lid lifts off completely rather than opening on hinges.,Neutral
+R0149,electronics,Its quiet keys let me type without disturbing the person working beside me. The keyboard is used at a shared desk.,Positive
+R0150,household appliances,The blender lid leaks whenever I blend a normal serving. I wash the blender jug straight after each use.,Negative
+R0151,furniture,The shoe rack tiers are too weak and bend under ordinary shoes. The shoe rack stands inside our front entrance.,Negative
+R0152,sports accessories,The sports bottle holds seven hundred millilitres and has a loop on its cap.,Neutral
+R0153,household appliances,The sandwich maker has space for two sandwiches cut into triangles. We use the sandwich maker for quick lunches.,Neutral
+R0154,household appliances,The sandwich maker leaves the centre cold while burning the edges.,Negative
+R0155,household appliances,We run the pedestal fan in the bedroom at night. The fan has three speed buttons and a separate oscillation control.,Neutral
+R0156,clothing,The scarf has a checked pattern on both sides with no separate lining.,Neutral
+R0157,sports accessories,The gym towel folds into a small pouch and has a hanging loop.,Neutral
+R0158,sports accessories,The goggles seal comfortably and keep water out throughout my swim.,Positive
+R0159,household appliances,The mixer struggles with ordinary cake batter and smells hot after a minute. I use the hand mixer for small batches of cake batter.,Negative
+R0160,electronics,The e-reader lets me change the font size and choose a warm or cool backlight. I read on this e-reader for about an hour before bed.,Neutral
+R0161,clothing,The skirt lining twists around my legs and makes walking uncomfortable.,Negative
+R0162,furniture,The desk stays steady while I write and has room for my laptop and notes. This desk is used for studying in a small bedroom.,Positive
+R0163,clothing,My shirt has kept its shape and colour after repeated washing.,Positive
+R0164,household appliances,We make toast for breakfast most mornings. The toaster has two slots and a dial with six browning settings.,Neutral
+R0165,electronics,The monitor light brightens my desk evenly without reflecting in the screen.,Positive
+R0166,household appliances,The toaster lever refuses to stay down unless I hold it in place.,Negative
+R0167,household appliances,"The vacuum is easy to carry, and emptying its container is straightforward. I carry the vacuum between two floors of the house.",Positive
+R0168,sports accessories,The gloves bunch up under my fingers and make gripping weights uncomfortable.,Negative
+R0169,clothing,I have been using the jeans on most weekends. The jeans fasten with a zip and one metal button.,Neutral
+R0170,sports accessories,The running belt zip jammed on its first outing and trapped my phone. I use the belt during short runs before work.,Negative
+R0171,electronics,Several keyboard keys need a second press before the letter appears.,Negative
+R0172,electronics,Its quiet keys let me type without disturbing the person working beside me.,Positive
+R0173,sports accessories,The bands stretch smoothly and provide consistent resistance through each movement.,Positive
+R0174,sports accessories,The front light flickers over small bumps and gives very little usable light.,Negative
+R0175,sports accessories,The skipping rope grips become slippery almost as soon as I start sweating. My skipping sessions usually last about fifteen minutes.,Negative
+R0176,furniture,The dining chair joints stay firm despite being moved around frequently. The dining chairs are moved between the kitchen and dining area.,Positive
+R0177,furniture,We hang bags as well as coats on the stand. The coat stand uses rounded wooden hooks attached to a central pole.,Neutral
+R0178,clothing,I followed the sweater's hand-washing instructions. The sweater dried evenly and retained its original fit.,Positive
+R0179,furniture,"I put the bedside cabinet together on my own. Assembly was straightforward, and the finished bedside cabinet feels sturdy.",Positive
+R0180,sports accessories,The gym towel developed a stale smell that remains after washing. The towel is washed after each training session.,Negative
+R0181,furniture,The coat stand stays upright with several jackets hanging on one side. This coat stand is near our front door.,Positive
+R0182,electronics,The power bank has two output ports and four indicator lights.,Neutral
+R0183,furniture,The dining chairs have a sharp front edge that presses into our legs. We use these dining chairs for family meals.,Negative
+R0184,furniture,The coffee table has a lower shelf and rounded corners.,Neutral
+R0185,clothing,"The belt can be shortened at the buckle, although I have left its length unchanged. I have worn the belt daily for several weeks.",Neutral
+R0186,sports accessories,The yoga mat grips the floor firmly and cushions my knees during stretches. I use this yoga mat on a smooth indoor floor.,Positive
+R0187,electronics,The keyboard offers two tilt positions; I leave it on the lower setting. The keyboard is used at a shared desk.,Neutral
+R0188,household appliances,The rice pot coating started peeling after only a few careful washes.,Negative
+R0189,electronics,The mouse has two side buttons and uses one replaceable battery.,Neutral
+R0190,furniture,The shoe rack uses plastic connectors between its metal bars. I assembled the shoe rack before putting it by the door.,Neutral
+R0191,furniture,The coat stand has six hooks at two different heights. This coat stand is near our front door.,Neutral
+R0192,clothing,"I wear this hoodie when relaxing at home. The hoodie's inner fabric is soft, and the sleeves give me room to move.",Positive
+R0193,electronics,The hub provides four USB sockets along one edge and a short connecting lead.,Neutral
+R0194,electronics,The light is powered by USB and uses a padded clamp instead of screws.,Neutral
+R0195,electronics,The portable speaker keeps losing its connection when my phone is in my pocket.,Negative
+R0196,household appliances,The toaster crumb tray slides out easily and makes cleanup quick. The toaster stays on a narrow section of our counter.,Positive
+R0197,clothing,I wear this hoodie when relaxing at home. The hoodie has one front pouch and a drawstring around the hood.,Neutral
+R0198,household appliances,The mixer starts with a sudden burst that throws ingredients out of the bowl. The hand mixer is used in a fairly deep mixing bowl.,Negative
+R0199,furniture,The dining chair joints stay firm despite being moved around frequently.,Positive
+R0200,clothing,After one careful wash the sweater stretched unevenly and hangs crookedly.,Negative
+R0201,electronics,"I use the webcam microphone for a weekly online class. The webcam microphone is built in, with no separate volume dial on the housing.",Neutral
+R0202,sports accessories,The rope handles remain comfortable even when my hands get sweaty.,Positive
+R0203,household appliances,The mixer starts with a sudden burst that throws ingredients out of the bowl.,Negative
+R0204,electronics,I loaded several long books onto the e-reader for a holiday. The e-reader freezes between chapters and keeps forgetting my place.,Negative
+R0205,furniture,The dining chairs have a sharp front edge that presses into our legs.,Negative
+R0206,clothing,The socks stay in place and cushion my heels without bunching up. These socks are worn with my everyday trainers.,Positive
+R0207,sports accessories,The rope handles are hollow plastic with a textured covering. My skipping sessions usually last about fifteen minutes.,Neutral
+R0208,sports accessories,I bought these swimming goggles for indoor pool sessions. The goggles have an adjustable strap and interchangeable nose pieces.,Neutral
+R0209,furniture,Each dining chair has felt pads attached underneath its four legs.,Neutral
+R0210,sports accessories,I bought these swimming goggles for indoor pool sessions. The goggles seal comfortably and keep water out throughout my swim.,Positive
+R0211,clothing,The scarf is worn over a dark wool coat. The scarf does not shed fibres onto my coat and still looks fresh.,Positive
+R0212,furniture,"Assembly was straightforward, and the finished bedside cabinet feels sturdy.",Positive
+R0213,furniture,We hang bags as well as coats on the stand. The rough coat hooks caught and pulled threads from my jacket.,Negative
+R0214,household appliances,I use this kettle to make tea several times a day. The kettle holds one and a half litres and has a visible water gauge.,Neutral
+R0215,sports accessories,The bicycle light set includes a white front lamp and a red rear lamp.,Neutral
+R0216,electronics,My headphones usually spend the afternoon connected to a laptop. After half an hour the headphone band presses painfully against my head.,Negative
+R0217,furniture,The shoe rack has three slatted tiers and space underneath for flat sandals.,Neutral
+R0218,household appliances,I use this food processor to prepare vegetables for dinner. The food processor has a chopping blade and a separate slicing disc.,Neutral
+R0219,household appliances,The fan height can be changed by loosening a collar on the stand. The fan stands beside a chair in the living room.,Neutral
+R0220,electronics,The cable reaches my seat easily and charges without needing to be held at an angle. This charging cable stays beside the sofa.,Positive
+R0221,furniture,The chair stands on a tiled floor in my study. The chair has five wheels and a lever below the right side of the seat.,Neutral
+R0222,furniture,"The desk arrives flat packed, with the legs and top in separate pieces. I assembled the desk with the tools included in the box.",Neutral
+R0223,electronics,I type notes on this keyboard during evening classes. Several keyboard keys need a second press before the letter appears.,Negative
+R0224,household appliances,The sandwich maker seals the edges neatly and heats the filling evenly.,Positive
+R0225,household appliances,The vacuum cleaner has a floor head and a separate narrow nozzle.,Neutral
+R0226,clothing,The jeans have five pockets and a straight cut from the knee down. I bought these jeans for everyday wear around town.,Neutral
+R0227,clothing,The belt slips through its buckle and needs tightening throughout the day.,Negative
+R0228,sports accessories,I use the bicycle lights on evening rides around town. The bicycle front light makes the road clearly visible and holds a steady beam.,Positive
+R0229,household appliances,"The mixer speed changes smoothly, so ingredients stay in the bowl.",Positive
+R0230,electronics,I keep a power bank in my bag for long journeys. This power bank runs flat before my phone reaches half a charge.,Negative
+R0231,electronics,The webcam microphone adds a constant buzz that distracts everyone on the call.,Negative
+R0232,household appliances,I use this kettle to make tea several times a day. The kettle boils a full jug quickly and switches off reliably.,Positive
+R0233,electronics,The webcam clips onto the monitor and has a sliding privacy cover.,Neutral
+R0234,household appliances,The blender has a removable jug and a pulse button beside the speed dial. I wash the blender jug straight after each use.,Neutral
+R0235,electronics,The speaker is about the size of a mug and has controls on top. This speaker sits on a shelf in our kitchen.,Neutral
+R0236,household appliances,The iron has a steam setting and a dial marked with fabric types.,Neutral
+R0237,sports accessories,The rope turns freely and makes it easy to keep a steady rhythm. I use the skipping rope on a paved area outside.,Positive
+R0238,furniture,We bought the bookshelf for paperbacks and a few folders. The bookshelf holds our books without sagging and feels reassuringly solid.,Positive
+R0239,sports accessories,"The lenses remain clear during my swim, with very little fogging.",Positive
+R0240,furniture,The folding table locks firmly and gives us a stable surface for crafts. The folding table is brought out for occasional craft sessions.,Positive
+R0241,household appliances,"The fan base feels secure, and its head adjusts without slipping.",Positive
+R0242,sports accessories,The towel dries quickly and has stayed soft through repeated washing.,Positive
+R0243,furniture,One dining chair leg loosened after a few days and now feels unstable.,Negative
+R0244,clothing,The socks stay in place and cushion my heels without bunching up.,Positive
+R0245,electronics,This mouse skips across the screen and makes precise selection frustrating. I bought a mouse for editing spreadsheets at home.,Negative
+R0246,sports accessories,The gloves have fabric panels on the back and padded sections on the palms.,Neutral
+R0247,furniture,The bookshelf arrived with chipped corners and an uneven finish.,Negative
+R0248,household appliances,We run the pedestal fan in the bedroom at night. The fan moves enough air for comfort while remaining quiet enough for sleep.,Positive
+R0249,electronics,"The headphone cushions cover my ears, and the band adjusts in small steps.",Neutral
+R0250,electronics,My desk has limited space beside the keyboard. This mouse is shorter than my old one but still uses a standard scroll wheel.,Neutral
+R0251,household appliances,The rice cooker includes a measuring cup and a plastic serving spoon.,Neutral
+R0252,household appliances,The blender has a removable jug and a pulse button beside the speed dial.,Neutral
+R0253,electronics,Two sockets on the USB hub have become loose after only a few days. The USB hub travels between my home and office desks.,Negative
+R0254,sports accessories,The running belt rides up and bounces against me throughout a jog.,Negative
+R0255,clothing,The sandals have adjustable heel straps and an open toe design.,Neutral
+R0256,electronics,"Repeated coiling has not damaged this cable, and both plugs still fit securely.",Positive
+R0257,household appliances,The rice cooker changes from cooking to warming automatically. Our rice cooker usually stays on the kitchen counter.,Neutral
+R0258,furniture,Each dining chair has felt pads attached underneath its four legs. The dining chairs are moved between the kitchen and dining area.,Neutral
+R0259,furniture,The coat stand hooks have smooth ends that do not snag fabric.,Positive
+R0260,furniture,The bedside drawer jams halfway and needs a hard pull to open.,Negative
+R0261,household appliances,The vacuum cleaner is used on rugs in our living room. The vacuum lifts crumbs and pet hair from the rug in a single pass.,Positive
+R0262,furniture,The coat stand tips over whenever I hang a heavier jacket on it.,Negative
+R0263,clothing,The jeans pinch behind my knees whenever I sit down.,Negative
+R0264,sports accessories,"The goggle lenses fog almost immediately, making it hard to see the lane.",Negative
+R0265,household appliances,We run the pedestal fan in the bedroom at night. The fan rattles loudly at every speed and keeps us awake.,Negative
+R0266,household appliances,The fan moves enough air for comfort while remaining quiet enough for sleep.,Positive
+R0267,household appliances,The rice cooker produces evenly cooked rice with no burnt layer underneath.,Positive
+R0268,sports accessories,The belt zip opens easily and keeps my keys securely inside. I use the belt during short runs before work.,Positive
+R0269,household appliances,"The kettle lid opens with a button, while its filter can be lifted out.",Neutral
+R0270,sports accessories,The yoga mat is six millimetres thick and came with a carrying strap. I use this yoga mat on a smooth indoor floor.,Neutral
+R0271,electronics,The power bank reliably charges my phone twice before it needs plugging in.,Positive
+R0272,electronics,The e-reader's soft lighting makes small print comfortable to read at night.,Positive
+R0273,sports accessories,"The bottle cap seals reliably, so my bag stays dry even when it tips over.",Positive
+R0274,household appliances,The iron drags on cotton and leaves creases after several passes.,Negative
+R0275,sports accessories,The towel dries quickly and has stayed soft through repeated washing. The towel is washed after each training session.,Positive
+R0276,clothing,"The belt coating peeled off quickly, leaving obvious patches around the holes.",Negative
+R0277,sports accessories,I rinse the goggles after each visit to the pool. The goggle lenses are lightly tinted rather than completely clear.,Neutral
+R0278,electronics,"I tried the power bank with the cable supplied in the box. A short cable comes with the power bank, but a wall adapter is separate.",Neutral
+R0279,sports accessories,The gloves dry quickly and have kept their shape after regular use.,Positive
+R0280,clothing,The scarf does not shed fibres onto my coat and still looks fresh.,Positive
+R0281,clothing,The belt has a brushed metal buckle and five adjustment holes. I use this belt with work trousers.,Neutral
+R0282,furniture,The desk stays steady while I write and has room for my laptop and notes.,Positive
+R0283,sports accessories,I bought these swimming goggles for indoor pool sessions. The goggles let water in at every turn despite repeated strap adjustments.,Negative
+R0284,electronics,The USB hub disconnects my external drive whenever I attach a second device. I use a USB hub to connect a mouse and an external drive.,Negative
+R0285,sports accessories,The sports bottle leaks through the closed cap and wets everything in my bag.,Negative
+R0286,clothing,The hoodie has been washed with similar colours. The hoodie's dark dye stained the other clothes in the same wash.,Negative
+R0287,electronics,The speaker is about the size of a mug and has controls on top.,Neutral
+R0288,furniture,The dining chair seats remain comfortable even when we linger after dinner. We use these dining chairs for family meals.,Positive
+R0289,sports accessories,These resistance bands are used for light exercises at home. The resistance band set contains three colour-coded strengths.,Neutral
+R0290,furniture,The ottoman lid lifts off completely rather than opening on hinges.,Neutral
+R0291,clothing,"I have worn the sandals several times each week. The sandal buckles hold their setting, so I no longer need to readjust them.",Positive
+R0292,clothing,These jeans allow plenty of movement while still fitting neatly at the waist.,Positive
+R0293,electronics,"I loaded several long books onto the e-reader for a holiday. Pages turn promptly, and the e-reader remembers exactly where I stopped.",Positive
+R0294,clothing,"The sandal buckles hold their setting, so I no longer need to readjust them.",Positive
+R0295,clothing,The hoodie has been washed with similar colours. The hoodie's drawstring can be removed before washing if needed.,Neutral
+R0296,household appliances,"The sandwich maker is stored in a cupboard after cooling. Food sticks firmly to the sandwich plates, making cleanup tedious.",Negative
+R0297,furniture,"I store the folding table behind a cupboard between uses. When folded, the table legs lie against the underside of the top.",Neutral
+R0298,household appliances,The sandwich maker is stored in a cupboard after cooling. The cooking plates wipe clean easily without food sticking in the grooves.,Positive
+R0299,furniture,The coffee table top has a wood-effect surface over a composite board.,Neutral
+R0300,electronics,The webcam keeps faces sharp even in our rather dim living room. Our webcam is mounted above a monitor for family calls.,Positive
+R0301,clothing,The pack contains three pairs of socks with different coloured cuffs.,Neutral
+R0302,sports accessories,The yoga mat slides across the floor whenever I change position. I use this yoga mat on a smooth indoor floor.,Negative
+R0303,household appliances,The blender jug holds a litre and has markings along the side.,Neutral
+R0304,electronics,The webcam produces a grainy picture that makes faces difficult to recognise. Our webcam is mounted above a monitor for family calls.,Negative
+R0305,household appliances,The vacuum has a washable filter and a transparent dust container.,Neutral
+R0306,electronics,My classmates can hear me clearly without my having to lean towards the webcam.,Positive
+R0307,electronics,"I type notes on this keyboard during evening classes. The keyboard gives a light, consistent response, and my fingers feel less tired.",Positive
+R0308,sports accessories,I air the gloves out after each gym visit. The gloves dry quickly and have kept their shape after regular use.,Positive
+R0309,sports accessories,I air the gloves out after each gym visit. The glove stitching came apart along the palm after a few sessions.,Negative
+R0310,electronics,The charging cable is two metres long and has a braided outer covering.,Neutral
+R0311,clothing,I wear this hoodie when relaxing at home. The hoodie sheds fluff over everything and feels rough inside.,Negative
+R0312,furniture,The shoe rack uses plastic connectors between its metal bars.,Neutral
+R0313,household appliances,The processor chops onions evenly and saves considerable preparation time.,Positive
+R0314,household appliances,The kettle spout dribbles hot water onto the counter whenever I pour.,Negative
+R0315,clothing,The denim and seams are holding up well despite frequent wear.,Positive
+R0316,furniture,The coffee table rocks on our level floor and spills drinks easily. This coffee table is in a compact living room.,Negative
+R0317,clothing,The hoodie has one front pouch and a drawstring around the hood.,Neutral
+R0318,sports accessories,The yoga mat grips the floor firmly and cushions my knees during stretches.,Positive
+R0319,clothing,I rotate these socks throughout the working week. Two socks developed holes at the toes before the end of the week.,Negative
+R0320,furniture,The coat stand uses rounded wooden hooks attached to a central pole.,Neutral
+R0321,furniture,We use the coffee table for snacks in the evenings. The coffee table top has a wood-effect surface over a composite board.,Neutral
+R0322,electronics,"The charging cable only works when I bend the connector, which is irritating.",Negative
+R0323,furniture,Minor spills wipe off the coffee table without leaving marks.,Positive
+R0324,sports accessories,The towel is made from microfibre and has stitched edges on all four sides.,Neutral
+R0325,clothing,The hoodie's drawstring can be removed before washing if needed.,Neutral
+R0326,electronics,The speaker distorts spoken words even at a moderate volume.,Negative
+R0327,furniture,The ottoman lid sags when used as a seat and feels poorly supported.,Negative
+R0328,clothing,The waistband fits as described and lies flat without digging in.,Positive
+R0329,electronics,This power bank runs flat before my phone reaches half a charge.,Negative
+R0330,household appliances,The processor will only start when its lid is locked into position.,Neutral
+R0331,clothing,The jeans fasten with a zip and one metal button.,Neutral
+R0332,electronics,The portable speaker keeps losing its connection when my phone is in my pocket. I take the portable speaker outside while gardening.,Negative
+R0333,sports accessories,The yoga mat slides across the floor whenever I change position.,Negative
+R0334,furniture,The folding table has a carrying handle underneath the top.,Neutral
+R0335,household appliances,The mixer combines thick batter smoothly without straining my wrist.,Positive
+R0336,clothing,Rain soaked through the jacket's shoulders within ten minutes.,Negative
+R0337,sports accessories,I use the bicycle lights on evening rides around town. The front light flickers over small bumps and gives very little usable light.,Negative
+R0338,furniture,"The desk arrives flat packed, with the legs and top in separate pieces.",Neutral
+R0339,furniture,The chair rolls smoothly and holds its chosen height all day.,Positive
+R0340,furniture,The coat stand tips over whenever I hang a heavier jacket on it. This coat stand is near our front door.,Negative
+R0341,furniture,The ottoman holds our blankets neatly and provides a comfortable extra seat.,Positive
+R0342,household appliances,The vacuum lifts crumbs and pet hair from the rug in a single pass.,Positive
+R0343,electronics,"I tried the power bank with the cable supplied in the box. Charging starts straight away, and the power bank stays comfortably cool.",Positive
+R0344,clothing,The scarf is worn over a dark wool coat. The scarf has a checked pattern on both sides with no separate lining.,Neutral
+R0345,furniture,One dining chair leg loosened after a few days and now feels unstable. The dining chairs are moved between the kitchen and dining area.,Negative
+R0346,electronics,"The mouse tracks small movements accurately, which makes selecting spreadsheet cells easy.",Positive
+R0347,electronics,The speaker reconnects to my phone immediately each time I go outside. I take the portable speaker outside while gardening.,Positive
+R0348,household appliances,The inner rice pot lifts out easily and washes clean with little effort. Our rice cooker usually stays on the kitchen counter.,Positive
+R0349,household appliances,The processor leaves large pieces untouched while turning the rest to mush.,Negative
+R0350,clothing,"The sock elastic remains comfortable after many washes, with no sagging.",Positive
+R0351,sports accessories,Both bicycle lights charge through covered USB sockets on their undersides.,Neutral
+R0352,sports accessories,A resistance band snapped during a gentle stretch on the second day.,Negative
+R0353,clothing,The waistband is much tighter than the stated measurements suggested.,Negative
+R0354,clothing,The pack contains three pairs of socks with different coloured cuffs. These socks are worn with my everyday trainers.,Neutral
+R0355,furniture,"The folding table latch slips, making the top feel unsafe to lean on. The folding table is brought out for occasional craft sessions.",Negative
+R0356,household appliances,The blender leaves large pieces of fruit even after several blending cycles.,Negative
+R0357,furniture,We use the coffee table for snacks in the evenings. Minor spills wipe off the coffee table without leaving marks.,Positive
+R0358,furniture,The folding table has a carrying handle underneath the top. The folding table is brought out for occasional craft sessions.,Neutral
+R0359,household appliances,The fan height can be changed by loosening a collar on the stand.,Neutral
+R0360,furniture,"The bookshelf finish is smooth, and the edges look neatly joined.",Positive
+R0361,sports accessories,I refill the bottle at the gym between sessions. The sports bottle has volume marks printed along one side.,Neutral
+R0362,furniture,The shoe rack keeps several pairs organised without taking up much floor space. The shoe rack stands inside our front entrance.,Positive
+R0363,electronics,This mouse is shorter than my old one but still uses a standard scroll wheel.,Neutral
+R0364,household appliances,The kettle boils a full jug quickly and switches off reliably.,Positive
+R0365,furniture,The coffee table rocks on our level floor and spills drinks easily.,Negative
+R0366,electronics,The cable covering split near the plug within a week of ordinary use.,Negative
+R0367,household appliances,The fan rattles loudly at every speed and keeps us awake.,Negative
+R0368,electronics,"The mouse tracks small movements accurately, which makes selecting spreadsheet cells easy. I bought a mouse for editing spreadsheets at home.",Positive
+R0369,electronics,I use the webcam microphone for a weekly online class. The webcam microphone adds a constant buzz that distracts everyone on the call.,Negative
+R0370,electronics,I use these headphones on the bus to work. The headphones have separate buttons for volume and a cable for wired listening.,Neutral
+R0371,household appliances,I fill the iron from a jug before using it. The iron spits water and leaves wet patches across freshly pressed clothes.,Negative
+R0372,electronics,"A short cable comes with the power bank, but a wall adapter is separate.",Neutral
+R0373,household appliances,The blender jug holds a litre and has markings along the side. I bought the blender mainly for fruit smoothies.,Neutral
+R0374,household appliances,"The blender jug rinses clean easily, and the lid seals without leaking. I wash the blender jug straight after each use.",Positive
+R0375,furniture,The chair stands on a tiled floor in my study. The chair rolls smoothly and holds its chosen height all day.,Positive
+R0376,household appliances,The sandwich maker has space for two sandwiches cut into triangles.,Neutral
+R0377,furniture,The bookshelf sits beside a doorway. The bookshelf is taller than the adjacent cabinet and has an open back.,Neutral
+R0378,household appliances,The toaster cord stores underneath the base when the appliance is unplugged. The toaster stays on a narrow section of our counter.,Neutral
+R0379,clothing,These socks slide under my heels repeatedly and rub against my shoes. These socks are worn with my everyday trainers.,Negative
+R0380,furniture,The bedside drawer opens smoothly and closes without waking anyone.,Positive
+R0381,furniture,The shoe rack snapped together neatly and remains level with shoes on it.,Positive
+R0382,household appliances,"The sandwich maker is stored in a cupboard after cooling. The sandwich maker stores upright, with its cord wrapped around the base.",Neutral
+R0383,clothing,"This shirt has a chest pocket, short sleeves and a straight hem.",Neutral
+R0384,clothing,I use this sweater in an office with air conditioning. The sweater provides just enough warmth and feels soft around the cuffs.,Positive
+R0385,household appliances,The vacuum leaves most of the crumbs behind even on its highest setting.,Negative
+R0386,sports accessories,The foam roller developed a dent immediately and no longer rolls evenly.,Negative
+R0387,electronics,My desk has limited space beside the keyboard. The mouse wheel squeaks on every turn and sometimes scrolls backwards.,Negative
+R0388,sports accessories,The sports bottle has volume marks printed along one side.,Neutral
+R0389,furniture,I store the folding table behind a cupboard between uses. The folding table folds easily and is light enough for me to carry alone.,Positive
+R0390,clothing,The skirt was ordered in my usual size. The waistband fits as described and lies flat without digging in.,Positive
+R0391,electronics,The hub has an aluminium case and no individual switches for its ports.,Neutral
+R0392,household appliances,The processor bowl latch is difficult to engage and keeps stopping the motor.,Negative
+R0393,electronics,The headphones hiss so loudly that quiet dialogue becomes hard to follow.,Negative
+R0394,household appliances,The fan head slowly droops after adjustment and will not hold its angle. The fan stands beside a chair in the living room.,Negative
+R0395,household appliances,The kettle pours neatly without splashing or dripping down its side.,Positive
+R0396,furniture,The folding table folds easily and is light enough for me to carry alone.,Positive
+R0397,clothing,The scarf leaves a layer of loose fibres across my coat every time.,Negative
+R0398,electronics,Our small speaker fills the kitchen with clear sound without rattling on the shelf. This speaker sits on a shelf in our kitchen.,Positive
+R0399,sports accessories,The running belt has a reflective strip stitched along the pocket opening.,Neutral
+R0400,furniture,We bought the bookshelf for paperbacks and a few folders. The bookshelf shelves bowed under a modest row of paperbacks.,Negative
+R0401,furniture,This bedside cabinet holds a lamp and some reading material. The bedside drawer opens smoothly and closes without waking anyone.,Positive
+R0402,furniture,The bedside cabinet comes with a separate handle that screws onto the drawer.,Neutral
+R0403,furniture,The folding table locks firmly and gives us a stable surface for crafts.,Positive
+R0404,electronics,Books are organised by title or author on this e-reader's home screen.,Neutral
+R0405,household appliances,I fill the iron from a jug before using it. The iron's water tank is filled through a small flap near the handle.,Neutral
+R0406,furniture,The shoe rack has three slatted tiers and space underneath for flat sandals. The shoe rack stands inside our front entrance.,Neutral
+R0407,clothing,"A seam on the jeans opened after two outings, leaving a visible hole.",Negative
+R0408,sports accessories,The rope turns freely and makes it easy to keep a steady rhythm.,Positive
+R0409,household appliances,"The sandwich maker stores upright, with its cord wrapped around the base.",Neutral
+R0410,electronics,I can wear these headphones through several meetings without sore ears.,Positive
+R0411,furniture,This bedside cabinet holds a lamp and some reading material. The bedside drawer jams halfway and needs a hard pull to open.,Negative
+R0412,clothing,"I bought this skirt for walks and casual outings. The skirt moves freely when I walk, and its pockets are genuinely useful.",Positive
+R0413,sports accessories,"I refill the bottle at the gym between sessions. The wide bottle opening makes cleaning easy, with no lingering smell.",Positive
+R0414,electronics,These headphones keep voices clear even when the bus engine is running.,Positive
+R0415,furniture,I store the folding table behind a cupboard between uses. The folding table hinges are so stiff that opening it is a struggle.,Negative
+R0416,clothing,"The jacket folds into its own pocket, though I usually hang it by the door.",Neutral
+R0417,furniture,The dining chairs have wooden backs and removable seat cushions.,Neutral
+R0418,clothing,"The jacket goes in my backpack when the weather changes. The jacket folds into its own pocket, though I usually hang it by the door.",Neutral
+R0419,clothing,I have worn the sandals several times each week. The sandals close with buckles rather than hook-and-loop straps.,Neutral
+R0420,clothing,I use this sweater in an office with air conditioning. The sweater has a round neck and ribbed cuffs with no pockets.,Neutral
+R0421,furniture,The chair slowly sinks whenever I sit on it and will not hold its height.,Negative
+R0422,household appliances,The mixer struggles with ordinary cake batter and smells hot after a minute.,Negative
+R0423,sports accessories,The bicycle light mount loosened during a ride and dropped the lamp.,Negative
+R0424,sports accessories,The foam roller is shorter than my mat is wide and weighs less than a kilogram. The roller is kept beside my exercise mat.,Neutral
+R0425,sports accessories,The gym towel developed a stale smell that remains after washing.,Negative
+R0426,furniture,The desk has a rectangular top and a single drawer underneath.,Neutral
+R0427,furniture,I put the bedside cabinet together on my own. The bedside cabinet comes with a separate handle that screws onto the drawer.,Neutral
+R0428,household appliances,The hand mixer comes with two beaters and a pair of dough hooks. I use the hand mixer for small batches of cake batter.,Neutral
+R0429,household appliances,The rice cooker scorches the bottom while leaving the upper rice hard. I use the rice cooker for small family meals.,Negative
+R0430,electronics,The keyboard includes a number pad and connects with a fixed USB cable.,Neutral
+R0431,sports accessories,The foam roller is hollow inside and has raised ridges around its surface.,Neutral
+R0432,sports accessories,The goggles have an adjustable strap and interchangeable nose pieces.,Neutral
+R0433,furniture,The coffee table fits the space neatly and stays stable when we set cups down. This coffee table is in a compact living room.,Positive
+R0434,household appliances,The toaster has two slots and a dial with six browning settings.,Neutral
+R0435,furniture,"The bedside cabinet panels did not align, leaving a visible gap along one side.",Negative
+R0436,clothing,I took the rain jacket on a walk in steady drizzle. The rain jacket has a detachable hood and two zipped pockets.,Neutral
+R0437,clothing,The belt slips through its buckle and needs tightening throughout the day. I use this belt with work trousers.,Negative
+R0438,electronics,My desk has limited space beside the keyboard. The compact mouse fits my hand well and leaves room for a notebook.,Positive
+R0439,sports accessories,I roll up the yoga mat after each class. The mat has a textured surface on one side and a smoother underside.,Neutral
+R0440,clothing,"The hoodie has been washed with similar colours. The hoodie still looks tidy, with no fading or loose threads after washing.",Positive
+R0441,furniture,"Several desk screw holes were misplaced, so assembly took much longer than expected. I assembled the desk with the tools included in the box.",Negative
+R0442,household appliances,Our kettle is poured into both mugs and a small teapot. The kettle pours neatly without splashing or dripping down its side.,Positive
+R0443,sports accessories,The rope handles are hollow plastic with a textured covering.,Neutral
+R0444,furniture,A damp cup left a permanent ring on the coffee table almost immediately.,Negative
+R0445,household appliances,The processor bowl locks securely and detaches easily when cleaning is needed.,Positive
+R0446,household appliances,The toaster burns one side of the bread while leaving the other almost pale.,Negative
+R0447,furniture,The rough coat hooks caught and pulled threads from my jacket.,Negative
+R0448,sports accessories,I roll up the yoga mat after each class. The mat lies flat again quickly and is easy to wipe clean.,Positive
+R0449,electronics,This mouse skips across the screen and makes precise selection frustrating.,Negative
+R0450,electronics,The monitor light has three colour settings and a touch control on its end.,Neutral
+R0451,household appliances,I remove the processor bowl for cleaning after each meal. The processor bowl locks securely and detaches easily when cleaning is needed.,Positive
+R0452,household appliances,The vacuum cleaner is used on rugs in our living room. The vacuum cleaner has a floor head and a separate narrow nozzle.,Neutral
+R0453,sports accessories,The skipping rope length can be adjusted inside the handles.,Neutral
+R0454,electronics,The hub's sockets still grip firmly after months of connecting and unplugging cables. The USB hub travels between my home and office desks.,Positive
+R0455,clothing,I wore this cotton shirt during a warm afternoon outdoors. The cotton shirt feels airy against my skin and stays comfortable in the heat.,Positive
+R0456,sports accessories,The bands come in a drawstring pouch with a printed exercise guide. I pack the resistance bands in a small gym bag.,Neutral
+R0457,clothing,"The sandal straps sit comfortably, and the soles grip the pavement securely.",Positive
+R0458,clothing,This jacket packs down easily and comes out ready to wear without bulky creases.,Positive
+R0459,sports accessories,The roller covering stays in place and gives a controlled movement on the mat. The roller is kept beside my exercise mat.,Positive
+R0460,sports accessories,These resistance bands are used for light exercises at home. A resistance band snapped during a gentle stretch on the second day.,Negative
+R0461,clothing,The belt holds securely and lies flat under a shirt without a bulky buckle. I use this belt with work trousers.,Positive
+R0462,sports accessories,I detach the bicycle lights when leaving the bike outside. The bicycle light mount loosened during a ride and dropped the lamp.,Negative
+R0463,sports accessories,The skipping rope tangles repeatedly and interrupts every short session.,Negative
+R0464,electronics,The e-reader lets me change the font size and choose a warm or cool backlight.,Neutral
+R0465,clothing,"These sandals are for short trips to the shops. The sandal straps sit comfortably, and the soles grip the pavement securely.",Positive
+R0466,electronics,I use these headphones on the bus to work. These headphones keep voices clear even when the bus engine is running.,Positive
+R0467,household appliances,The rice cooker scorches the bottom while leaving the upper rice hard.,Negative
+R0468,household appliances,The blender turns frozen fruit into a smooth drink without leaving chunks. I bought the blender mainly for fruit smoothies.,Positive
+R0469,clothing,I followed the sweater's hand-washing instructions. The sweater takes overnight to dry on the flat rack I use.,Neutral
+R0470,sports accessories,The training gloves have open fingertips and straps around the wrists.,Neutral
+R0471,household appliances,The fan head slowly droops after adjustment and will not hold its angle.,Negative
+R0472,furniture,The coffee table fits the space neatly and stays stable when we set cups down.,Positive
+R0473,furniture,The ottoman fabric started fraying along the lid within a week. The ottoman sits beside the sofa where we rest our feet.,Negative
+R0474,clothing,I took the rain jacket on a walk in steady drizzle. The rain jacket kept my clothes dry without feeling heavy on my shoulders.,Positive
+R0475,sports accessories,I refill the bottle at the gym between sessions. The bottle gives water a persistent plastic taste despite repeated washing.,Negative
+R0476,furniture,The coffee table has a lower shelf and rounded corners. This coffee table is in a compact living room.,Neutral
+R0477,household appliances,The inner rice pot lifts out easily and washes clean with little effort.,Positive
+R0478,sports accessories,The sports bottle leaks through the closed cap and wets everything in my bag. I take this sports bottle on long walks.,Negative
+R0479,household appliances,This iron is used for cotton work shirts. The iron has a steam setting and a dial marked with fabric types.,Neutral
+R0480,electronics,A reusable strap is attached to the cable for keeping it coiled in a bag.,Neutral
+R0481,clothing,The sweater's fibres make my arms itch even over a thin shirt.,Negative
+R0482,household appliances,The hand mixer comes with two beaters and a pair of dough hooks.,Neutral
+R0483,household appliances,I use this food processor to prepare vegetables for dinner. The processor leaves large pieces untouched while turning the rest to mush.,Negative
+R0484,sports accessories,"The bottle cap seals reliably, so my bag stays dry even when it tips over. I take this sports bottle on long walks.",Positive
+R0485,electronics,The monitor light slips forward every time I try to adjust it.,Negative
+R0486,electronics,This speaker can connect over Bluetooth or through its auxiliary socket.,Neutral
+R0487,clothing,"I have worn the sandals several times each week. One sandal buckle broke during ordinary wear, making the pair unusable.",Negative
+R0488,sports accessories,The bands stay flat during use and do not pinch my skin.,Positive
+R0489,clothing,The skirt was ordered in my usual size. The skirt uses a fixed waistband rather than an elastic one.,Neutral
+R0490,electronics,The monitor light brightens my desk evenly without reflecting in the screen. I fitted the monitor light above my home office screen.,Positive
+R0491,furniture,The bookshelf is taller than the adjacent cabinet and has an open back.,Neutral
+R0492,clothing,The scarf feels warm without being scratchy and wraps comfortably around my neck. I bought a scarf for chilly mornings on the platform.,Positive
+R0493,clothing,"This scarf feels thin and scratchy, offering little comfort on cold mornings.",Negative
+R0494,electronics,My headphones usually spend the afternoon connected to a laptop. I can wear these headphones through several meetings without sore ears.,Positive
+R0495,clothing,"I rotate these socks throughout the working week. The sock elastic remains comfortable after many washes, with no sagging.",Positive
+R0496,sports accessories,The belt zip opens easily and keeps my keys securely inside.,Positive
+R0497,household appliances,This iron is used for cotton work shirts. The iron glides smoothly and removes deep creases without repeated passes.,Positive
+R0498,electronics,I keep a power bank in my bag for long journeys. The power bank has two output ports and four indicator lights.,Neutral
+R0499,household appliances,"The toaster browns both sides evenly, even when I use thicker slices.",Positive
+R0500,electronics,The e-reader has a bright patch across the screen that distracts me on every page.,Negative
+R0501,clothing,The jacket goes in my backpack when the weather changes. This jacket packs down easily and comes out ready to wear without bulky creases.,Positive
+R0502,clothing,These socks slide under my heels repeatedly and rub against my shoes.,Negative
+R0503,furniture,The ottoman fabric is soft and its seams have held up to daily use.,Positive
+R0504,furniture,The ottoman has a fabric outer cover and a dark lining inside.,Neutral
+R0505,furniture,The folding table hinges are so stiff that opening it is a struggle.,Negative
+R0506,clothing,I took the rain jacket on a walk in steady drizzle. Rain soaked through the jacket's shoulders within ten minutes.,Negative
+R0507,household appliances,"We make toast for breakfast most mornings. The toaster browns both sides evenly, even when I use thicker slices.",Positive
+R0508,household appliances,The rice cooker changes from cooking to warming automatically.,Neutral
+R0509,electronics,My monitor has a fairly narrow top edge. The light is powered by USB and uses a padded clamp instead of screws.,Neutral
+R0510,electronics,"Pages turn promptly, and the e-reader remembers exactly where I stopped.",Positive
+R0511,sports accessories,"The roller covering slips around its core, making movement unpredictable.",Negative
+R0512,household appliances,"The kettle switches off before the water boils, so I have to restart it.",Negative
+R0513,household appliances,The rice pot coating started peeling after only a few careful washes. Our rice cooker usually stays on the kitchen counter.,Negative
+R0514,clothing,"This scarf feels thin and scratchy, offering little comfort on cold mornings. I bought a scarf for chilly mornings on the platform.",Negative
+R0515,clothing,The scarf feels warm without being scratchy and wraps comfortably around my neck.,Positive
+R0516,electronics,The USB hub disconnects my external drive whenever I attach a second device.,Negative
+R0517,household appliances,The iron spits water and leaves wet patches across freshly pressed clothes.,Negative
+R0518,sports accessories,"This running belt carries my phone and a small key. The running belt stays snug without bouncing, even at a faster pace.",Positive
+R0519,furniture,"Several desk screw holes were misplaced, so assembly took much longer than expected.",Negative
+R0520,sports accessories,The yoga mat is six millimetres thick and came with a carrying strap.,Neutral
+R0521,electronics,The speaker distorts spoken words even at a moderate volume. This speaker sits on a shelf in our kitchen.,Negative
+R0522,electronics,"The charging cable only works when I bend the connector, which is irritating. This charging cable stays beside the sofa.",Negative
+R0523,sports accessories,The light mounts release easily but stay firmly attached while riding.,Positive
+R0524,furniture,We use the coffee table for snacks in the evenings. A damp cup left a permanent ring on the coffee table almost immediately.,Negative
+R0525,furniture,"The desk wobbles with every pen stroke, making study sessions annoying. This desk is used for studying in a small bedroom.",Negative
+R0526,sports accessories,The gloves bunch up under my fingers and make gripping weights uncomfortable. These training gloves are used for light weight sessions.,Negative
+R0527,furniture,"The folding table latch slips, making the top feel unsafe to lean on.",Negative
+R0528,clothing,The jacket zip catches the lining so often that getting it closed is a struggle.,Negative
+R0529,clothing,The skirt was ordered in my usual size. The waistband is much tighter than the stated measurements suggested.,Negative
+R0530,electronics,"The light's clamp holds firmly, and I can adjust its angle without shifting the monitor.",Positive
+R0531,clothing,"The skirt moves freely when I walk, and its pockets are genuinely useful.",Positive
+R0532,clothing,"The hoodie's inner fabric is soft, and the sleeves give me room to move.",Positive
+R0533,clothing,The shirt has been through several normal wash cycles. My shirt has kept its shape and colour after repeated washing.,Positive
+R0534,electronics,I carry the charging cable in a small work bag. The cable covering split near the plug within a week of ordinary use.,Negative
+R0535,electronics,"My monitor has a fairly narrow top edge. The light's clamp holds firmly, and I can adjust its angle without shifting the monitor.",Positive
+R0536,clothing,"I have been using the jeans on most weekends. A seam on the jeans opened after two outings, leaving a visible hole.",Negative
+R0537,furniture,"When folded, the table legs lie against the underside of the top.",Neutral
+R0538,clothing,I bought this skirt for walks and casual outings. The skirt falls below my knees and has a zip at the side.,Neutral
+R0539,electronics,This monitor light casts a glare across the display that makes reading harder.,Negative
+R0540,furniture,I use the office chair for several hours of remote work. The office chair supports my lower back well and feels comfortable through the afternoon.,Positive
+R0541,electronics,I use these headphones on the bus to work. The headphones hiss so loudly that quiet dialogue becomes hard to follow.,Negative
+R0542,household appliances,The cooking plates wipe clean easily without food sticking in the grooves.,Positive
+R0543,sports accessories,The gloves cushion my palms well and help me keep a secure grip. These training gloves are used for light weight sessions.,Positive
+R0544,household appliances,The food processor has a chopping blade and a separate slicing disc.,Neutral
+R0545,sports accessories,The goggle lenses are lightly tinted rather than completely clear.,Neutral
+R0546,household appliances,The iron glides smoothly and removes deep creases without repeated passes.,Positive
+R0547,furniture,The shoe rack snapped together neatly and remains level with shoes on it. I assembled the shoe rack before putting it by the door.,Positive
+R0548,electronics,The e-reader's soft lighting makes small print comfortable to read at night. I read on this e-reader for about an hour before bed.,Positive
+R0549,electronics,The cable reaches my seat easily and charges without needing to be held at an angle.,Positive
+R0550,household appliances,The rice cooker produces evenly cooked rice with no burnt layer underneath. I use the rice cooker for small family meals.,Positive
+R0551,sports accessories,The foam roller feels firm enough to work my muscles without collapsing.,Positive
+R0552,furniture,"The bookshelf sits beside a doorway. The bookshelf finish is smooth, and the edges look neatly joined.",Positive
+R0553,electronics,I keep a power bank in my bag for long journeys. The power bank reliably charges my phone twice before it needs plugging in.,Positive
+R0554,sports accessories,The mat lies flat again quickly and is easy to wipe clean.,Positive
+R0555,electronics,"My headphones usually spend the afternoon connected to a laptop. The headphone cushions cover my ears, and the band adjusts in small steps.",Neutral
+R0556,electronics,After half an hour the headphone band presses painfully against my head.,Negative
+R0557,sports accessories,I use the foam roller after an evening run. The foam roller is hollow inside and has raised ridges around its surface.,Neutral
+R0558,clothing,The skirt uses a fixed waistband rather than an elastic one.,Neutral
+R0559,sports accessories,The sports bottle holds seven hundred millilitres and has a loop on its cap. I take this sports bottle on long walks.,Neutral
+R0560,clothing,These sandals are for short trips to the shops. The sandal straps left painful marks after a short walk.,Negative
+R0561,clothing,The hoodie's dark dye stained the other clothes in the same wash.,Negative
+R0562,furniture,"The desk instructions were clear, and every screw lined up on the first attempt.",Positive
+R0563,clothing,I rotate these socks throughout the working week. The socks reach just above my ankles and have a seam across the toes.,Neutral
+R0564,furniture,The desk has a rectangular top and a single drawer underneath. This desk is used for studying in a small bedroom.,Neutral
+R0565,furniture,The shoe rack tiers are too weak and bend under ordinary shoes.,Negative
+R0566,household appliances,"Our kettle is poured into both mugs and a small teapot. The kettle lid opens with a button, while its filter can be lifted out.",Neutral
+R0567,sports accessories,I carry this gym towel for workouts and changing afterwards. The gym towel absorbs sweat quickly and feels gentle on my face.,Positive
+R0568,clothing,I have been using the jeans on most weekends. The denim and seams are holding up well despite frequent wear.,Positive
+R0569,sports accessories,The bottle gives water a persistent plastic taste despite repeated washing.,Negative
+R0570,furniture,The ottoman fabric is soft and its seams have held up to daily use. The ottoman sits beside the sofa where we rest our feet.,Positive
+R0571,clothing,The cotton shirt feels airy against my skin and stays comfortable in the heat.,Positive
+R0572,sports accessories,I use the foam roller after an evening run. The foam roller developed a dent immediately and no longer rolls evenly.,Negative
+R0573,sports accessories,The bicycle front light makes the road clearly visible and holds a steady beam.,Positive
+R0574,electronics,"The keyboard feet wobble, so the whole board rocks while I type. The keyboard is used at a shared desk.",Negative
+R0575,household appliances,The toaster cord stores underneath the base when the appliance is unplugged.,Neutral
+R0576,electronics,"The keyboard gives a light, consistent response, and my fingers feel less tired.",Positive
+R0577,electronics,The hub has an aluminium case and no individual switches for its ports. The USB hub travels between my home and office desks.,Neutral
+R0578,sports accessories,The running belt has one zipped pocket and an adjustable elastic strap.,Neutral
+R0579,furniture,The dining chairs have wooden backs and removable seat cushions. We use these dining chairs for family meals.,Neutral
+R0580,clothing,The belt holds securely and lies flat under a shirt without a bulky buckle.,Positive
+R0581,sports accessories,The skipping rope tangles repeatedly and interrupts every short session. I use the skipping rope on a paved area outside.,Negative
+R0582,electronics,The webcam produces a grainy picture that makes faces difficult to recognise.,Negative
+R0583,sports accessories,The resistance bands roll into tight cords and pinch my legs.,Negative
+R0584,furniture,"We bought the bookshelf for paperbacks and a few folders. The bookshelf has four shelves, two of which can be repositioned.",Neutral
+R0585,clothing,I wore this cotton shirt during a warm afternoon outdoors. The shirt's stiff fabric rubs my neck and makes it unpleasant to wear.,Negative
+R0586,household appliances,"Food sticks firmly to the sandwich plates, making cleanup tedious.",Negative
+R0587,electronics,I type notes on this keyboard during evening classes. The keyboard includes a number pad and connects with a fixed USB cable.,Neutral
+R0588,household appliances,I use this food processor to prepare vegetables for dinner. The processor chops onions evenly and saves considerable preparation time.,Positive
+R0589,furniture,The dining chair seats remain comfortable even when we linger after dinner.,Positive
+R0590,clothing,The belt surface remains smooth and the stitching has stayed intact.,Positive
+R0591,furniture,The coat stand stays upright with several jackets hanging on one side.,Positive
+R0592,furniture,The bookshelf sits beside a doorway. The bookshelf arrived with chipped corners and an uneven finish.,Negative
+R0593,sports accessories,"The roller covering slips around its core, making movement unpredictable. The roller is kept beside my exercise mat.",Negative
+R0594,clothing,"The belt coating peeled off quickly, leaving obvious patches around the holes. I have worn the belt daily for several weeks.",Negative
+R0595,clothing,The shirt has been through several normal wash cycles. The shirt's care label specifies a cool wash and line drying.,Neutral
+R0596,sports accessories,The goggles let water in at every turn despite repeated strap adjustments.,Negative
+R0597,furniture,I use the office chair for several hours of remote work. The office chair has adjustable height and fixed armrests.,Neutral
+R0598,sports accessories,I use the foam roller after an evening run. The foam roller feels firm enough to work my muscles without collapsing.,Positive
+R0599,household appliances,The mixer has five speed positions and a separate button to release the beaters. The hand mixer is used in a fairly deep mixing bowl.,Neutral
+R0600,household appliances,"The blender jug rinses clean easily, and the lid seals without leaking.",Positive
