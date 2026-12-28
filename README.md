@@ -9,12 +9,19 @@ deployment, reliability and safe foundation model integration.
 
 ## Current status
 
-Phase 3 is complete: local TF-IDF + Logistic Regression training, evaluation, a registration
-eligibility gate and saved-model inference. No AWS resources have been provisioned.
-Phase 4 is executing on existing `ml.t3.medium` Processing capacity, including
-training inside a Processing step; no upgrade or additional quota increase. No endpoint or Phase 5 work has begun.
-See [PLANNING.md](PLANNING.md) for the complete rubric and roadmap,
-and [AGENTS.md](AGENTS.md) for development instructions.
+- Phases 1-5: Completed.
+- Phase 6: Automated cloud deployment and security tests passed.
+- Approved model: review-sentiment version 1.
+- SageMaker Serverless inference: all three sentiment tests passed.
+- Unauthenticated requests are rejected.
+- Automatic resource cleanup verified; no active endpoints.
+- Application-level SDK integration and rollback documentation pending.
+- Phases 7-9: Bedrock integration, safety and final documentation pending.
+
+[Successful deployment evidence](https://github.com/tharunit26-lab/ai-customer-feedback-analysis/actions/runs/52323129848)
+
+See [PLANNING.md](PLANNING.md) for the roadmap and
+[AGENTS.md](AGENTS.md) for development instructions.
 
 ## Planned behavior and stack
 

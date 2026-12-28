@@ -174,3 +174,17 @@ Stay on the AWS Free plan: no upgrade, no out-of-pocket spending, and no further
 Read-only API confirmed ACTIVE FREE plan with USD 99.999072 credits remaining; reported expiry 2027-01-02 04:17:23 UTC. Profile ai-assignment is authenticated. Availability of suitable job quotas is being checked; credits alone do not guarantee service access. Save evidence before plan expiry.
 
 Quota check 2026-12-28: existing ml.t3.medium processing quota is 4; t3.large is 4 and t3.xlarge is 2. No positive CPU training-job quotas appeared; positive training quotas were GPU types. Prefer CPU processing steps (including calling the existing training function) over unnecessary GPUs. This requires adapting the pipeline training step and packaging model output, not changing the ML algorithm. No jobs started during this check.
+
+## Phase 6 - Cloud deployment evidence
+
+Date: 2026-12-28
+
+- Successful deployment and security verification:
+  https://github.com/tharunit26-lab/ai-customer-feedback-analysis/actions/runs/52323129848
+- Three authenticated inference tests passed.
+- JSON response content type verified.
+- Unsigned inference rejected with MissingAuthenticationTokenException.
+- Automatic cleanup completed.
+- Independent endpoint listing returned an empty list.
+- Raw evidence downloaded locally under evidence/phase6/.
+- Raw logs require sensitive-information review before publication.

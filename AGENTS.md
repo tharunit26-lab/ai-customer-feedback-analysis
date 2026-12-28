@@ -138,3 +138,22 @@ Stay on the AWS Free plan: no upgrade, no out-of-pocket spending, and no further
 Read-only API confirmed ACTIVE FREE plan with USD 99.999072 credits remaining; reported expiry 2027-01-02 04:17:23 UTC. Profile ai-assignment is authenticated. Availability of suitable job quotas is being checked; credits alone do not guarantee service access. Save evidence before plan expiry.
 
 Quota check 2026-12-28: existing ml.t3.medium processing quota is 4; t3.large is 4 and t3.xlarge is 2. No positive CPU training-job quotas appeared; positive training quotas were GPU types. Prefer CPU processing steps (including calling the existing training function) over unnecessary GPUs. This requires adapting the pipeline training step and packaging model output, not changing the ML algorithm. No jobs started during this check.
+
+## Current handoff - 2026-12-28
+
+This section supersedes earlier phase and authorization status notes.
+
+- Phases 1-5 completed successfully.
+- Phase 6 cloud deployment and security verification passed.
+- Approved model: review-sentiment version 1.
+- Serverless deployment uses 2048 MB and concurrency 1.
+- All three authenticated sentiment predictions passed.
+- Unsigned inference was rejected.
+- Automatic endpoint cleanup independently verified.
+- Boto3 application integration remains pending.
+- Deployment and rollback guide: docs/aws-phase6.md.
+- Next phase: Amazon Bedrock integration after user confirmation.
+- Develop and mock-test safety controls before exposing FM outputs.
+- Stay on AWS Free plan. No upgrade, additional quota requests,
+  out-of-pocket spending or idle endpoints.
+- Use only the personal ai-assignment AWS profile.

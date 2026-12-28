@@ -170,9 +170,9 @@ controls, failure handling and rollback verification.
 | 1 | Repository setup and project scaffolding | C2; foundation for C3 | Complete and approved |
 | 2 | Synthetic dataset generation, preprocessing and dataset splitting | A1, C2 | Complete and approved |
 | 3 | Local ML model training, evaluation and registration gate testing | A1, A2 | Complete and approved |
-| 4 | AWS infrastructure prerequisites and SageMaker training pipeline | A1, A2, C2 | Local code ready; SSO/prerequisites and spending approval pending |
-| 5 | Model registry, versioning and manual approval | A3 | Not started |
-| 6 | GitHub Actions deployment workflow and authenticated inference | A4, A5, A6 | Not started |
+| 4 | AWS infrastructure prerequisites and SageMaker training pipeline | A1, A2, C2 | Complete - cloud pipeline succeeded |
+| 5 | Model registry, versioning and manual approval | A3 | Complete - model v1 manually approved |
+| 6 | GitHub Actions deployment workflow and authenticated inference | A4, A5, A6 | Deployment verified; SDK integration and documentation pending |
 | 7 | Amazon Bedrock integration | B1 | Not started |
 | 8 | PII sanitization, output validation, guardrails and dependency failure testing | B2–B5 | Not started |
 | 9 | Documentation, evidence collection, demonstration preparation and resource cleanup | C1–C3, A6; evidence for A/B | Not started |
@@ -307,3 +307,52 @@ Stay on the AWS Free plan: no upgrade, no out-of-pocket spending, and no further
 Read-only API confirmed ACTIVE FREE plan with USD 99.999072 credits remaining; reported expiry 2027-01-02 04:17:23 UTC. Profile ai-assignment is authenticated. Availability of suitable job quotas is being checked; credits alone do not guarantee service access. Save evidence before plan expiry.
 
 Quota check 2026-12-28: existing ml.t3.medium processing quota is 4; t3.large is 4 and t3.xlarge is 2. No positive CPU training-job quotas appeared; positive training quotas were GPU types. Prefer CPU processing steps (including calling the existing training function) over unnecessary GPUs. This requires adapting the pipeline training step and packaging model output, not changing the ML algorithm. No jobs started during this check.
+
+## Phase 4-6 execution record - 2026-12-28
+
+This record supersedes earlier pending provisioning and execution notes.
+
+### Phase 4 - Cloud ML pipeline
+
+- SageMaker pipeline: review-analysis.
+- Execution ID: umen71mwt2kn.
+- Used existing ml.t3.medium Processing capacity.
+- Preprocessing, training, evaluation, validation gate and
+  model registration completed successfully.
+- Validation accuracy: 85.56%.
+- Validation macro F1: 85.39%.
+- Both exceeded the 80% registration threshold.
+- Held-out results remain 73.33% accuracy and 73.40% macro F1.
+- No account upgrade or additional quota request was required
+  for the successful execution.
+
+### Phase 5 - Model registry
+
+- Model package group: review-sentiment.
+- Registered model version: 1.
+- Initial status: PendingManualApproval.
+- Model version 1 was manually approved.
+
+### Phase 6 - Automated deployment
+
+- GitHub Actions authenticates using IAM and OIDC.
+- Deployment accepts a specific approved model version.
+- Original model bytes are preserved and verified using SHA256.
+- Deployment package adds a custom inference handler.
+- SageMaker Serverless: 2048 MB memory, maximum concurrency 1.
+- Python import failure resolved using explicit PYTHONPATH.
+- Model server configured with one worker.
+- Positive, Negative and Neutral inference tests passed.
+- Response content type verified as application/json.
+- Unsigned inference rejected with MissingAuthenticationTokenException.
+- Endpoint, endpoint configuration and hosting model deleted.
+- Independent endpoint listing confirmed zero active endpoints.
+
+Successful workflow:
+https://github.com/tharunit26-lab/ai-customer-feedback-analysis/actions/runs/52323129848
+
+Remaining:
+- Boto3 application-level inference integration.
+- Rollback documentation and final evidence review.
+- Bedrock integration, safety controls and final demonstration.
+
