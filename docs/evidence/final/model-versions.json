@@ -1,0 +1,14 @@
+{
+    "ModelPackageSummaryList": [
+        {
+            "ModelPackageGroupName": "review-sentiment",
+            "ModelPackageVersion": 1,
+            "ModelPackageArn": "arn:aws:sagemaker:us-east-1:362223162420:model-package/review-sentiment/1",
+            "ModelPackageDescription": "Validation-gated synthetic-review prototype; local held-out accuracy 73.33%, macro F1 73.40%.",
+            "CreationTime": "2026-12-28T19:15:59.019000+05:30",
+            "ModelPackageStatus": "Completed",
+            "ModelApprovalStatus": "Approved",
+            "ModelPackageRegistrationType": "Registered"
+        }
+    ]
+}

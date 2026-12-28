@@ -356,3 +356,49 @@ Remaining:
 - Rollback documentation and final evidence review.
 - Bedrock integration, safety controls and final demonstration.
 
+
+## Final implementation status - 2026-12-28
+
+This status supersedes earlier roadmap and progress entries.
+
+| Phase | Status |
+|---|---|
+| Phase 1 - Project setup | Completed |
+| Phase 2 - Synthetic dataset | Completed |
+| Phase 3 - Local ML model and evaluation | Completed |
+| Phase 4 - SageMaker pipeline | Completed |
+| Phase 5 - Model registry and approval | Completed |
+| Phase 6 - CI/CD and authenticated deployment | Completed |
+| Phase 7 - Foundation model and AI safety | Completed |
+| Phase 8 - Application integration and testing | Completed |
+| Phase 9 - Documentation and submission | In progress |
+
+### Verified results
+
+- Cloud pipeline: all five steps succeeded.
+- Cloud validation accuracy: 85.56%.
+- Cloud validation macro F1: 85.39%.
+- Model version 1: Completed and Approved.
+- Bedrock Guardrail version 1: READY.
+- Local tests: 97 passed.
+- Authenticated cloud inference: verified.
+- Unsigned inference: rejected.
+- Live foundation model integration: verified.
+- Safe partial application response: verified.
+- Automatic endpoint cleanup: verified.
+- Architecture document: completed.
+- Technical decision note: completed.
+- README and assessment mapping: updated.
+- Final AWS API evidence: collected.
+
+### Remaining work
+
+- Prepare the demonstration guide.
+- Review and commit final documentation.
+- Perform a bounded interactive CLI demonstration.
+- Record the submission video within five minutes.
+- Clean up remaining project AWS resources.
+- Verify final repository and submission readiness.
+
+Do not repeat training or provisioning unnecessarily.
+Do not upgrade the AWS Free plan.

@@ -1,0 +1,64 @@
+{
+    "PipelineExecutionSteps": [
+        {
+            "StepName": "Register",
+            "StartTime": "2026-12-28T19:15:57.628000+05:30",
+            "EndTime": "2026-12-28T19:15:59.092000+05:30",
+            "StepStatus": "Succeeded",
+            "Metadata": {
+                "RegisterModel": {
+                    "Arn": "arn:aws:sagemaker:us-east-1:362223162420:model-package/review-sentiment/1"
+                }
+            },
+            "AttemptCount": 1
+        },
+        {
+            "StepName": "ValidationGate",
+            "StartTime": "2026-12-28T19:12:28.455000+05:30",
+            "EndTime": "2026-12-28T19:12:28.627000+05:30",
+            "StepStatus": "Succeeded",
+            "Metadata": {
+                "Condition": {
+                    "Outcome": "True"
+                }
+            },
+            "AttemptCount": 1
+        },
+        {
+            "StepName": "Evaluate",
+            "StartTime": "2026-12-28T19:09:54.143000+05:30",
+            "EndTime": "2026-12-28T19:12:27.749000+05:30",
+            "StepStatus": "Succeeded",
+            "Metadata": {
+                "ProcessingJob": {
+                    "Arn": "arn:aws:sagemaker:us-east-1:362223162420:processing-job/pipelines-umen71mwt2kn-Evaluate-tBYxZwCpPq"
+                }
+            },
+            "AttemptCount": 1
+        },
+        {
+            "StepName": "Train",
+            "StartTime": "2026-12-28T19:07:20.933000+05:30",
+            "EndTime": "2026-12-28T19:09:53.460000+05:30",
+            "StepStatus": "Succeeded",
+            "Metadata": {
+                "ProcessingJob": {
+                    "Arn": "arn:aws:sagemaker:us-east-1:362223162420:processing-job/pipelines-umen71mwt2kn-Train-gCKT3OzfDH"
+                }
+            },
+            "AttemptCount": 1
+        },
+        {
+            "StepName": "Preprocess",
+            "StartTime": "2026-12-28T19:04:47.649000+05:30",
+            "EndTime": "2026-12-28T19:07:20.357000+05:30",
+            "StepStatus": "Succeeded",
+            "Metadata": {
+                "ProcessingJob": {
+                    "Arn": "arn:aws:sagemaker:us-east-1:362223162420:processing-job/pipelines-umen71mwt2kn-Preprocess-Qso7lfU0gu"
+                }
+            },
+            "AttemptCount": 1
+        }
+    ]
+}

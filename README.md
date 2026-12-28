@@ -9,31 +9,42 @@ deployment, reliability and safe foundation model integration.
 
 ## Current status
 
-- Phases 1-5: Completed.
-- Phase 6: Automated cloud deployment and security tests passed.
+- Phases 1-8: Completed and verified.
+- Phase 9: Final documentation and demonstration in progress.
 - Approved model: review-sentiment version 1.
-- SageMaker Serverless inference: all three sentiment tests passed.
-- Unauthenticated requests are rejected.
-- Automatic resource cleanup verified; no active endpoints.
-- Application-level SDK integration and rollback documentation pending.
-- Phases 7-9: Bedrock integration, safety and final documentation pending.
+- Cloud validation accuracy: 85.56%.
+- Cloud validation macro F1: 85.39%.
+- Local test suite: 97 tests passed.
+- Authenticated SageMaker inference verified.
+- Unauthenticated inference rejected.
+- Live Bedrock integration and application safety tests passed.
+- Automatic endpoint cleanup verified.
 
-[Successful deployment evidence](https://github.com/tharunit26-lab/ai-customer-feedback-analysis/actions/runs/52323129848)
+[Successful integrated AWS workflow](https://github.com/tharunit26-lab/ai-customer-feedback-analysis/actions/runs/52327365617)
 
-See [PLANNING.md](PLANNING.md) for the roadmap and
-[AGENTS.md](AGENTS.md) for development instructions.
+## Solution overview
 
-## Planned behavior and stack
+The Python CLI accepts a synthetic retail product review.
+A custom TF-IDF and Logistic Regression model classifies
+sentiment as Positive, Negative or Neutral.
 
-A Python CLI will accept a synthetic retail review. TF-IDF and Scikit-learn
-Logistic Regression will classify it as Positive, Negative or Neutral. Amazon
-Bedrock will produce a concise summary and actionable improvement recommendations,
-protected by PII sanitization, Bedrock Guardrails and Pydantic JSON validation.
+Amazon Bedrock Nova Micro generates a summary and product
+improvement recommendations. PII sanitization, Bedrock
+Guardrails and Pydantic validation protect the application.
 
-AWS services: S3, SageMaker AI Pipelines, Model Registry and Endpoint, and Bedrock.
-GitHub Actions will deploy an explicitly selected, manually approved model version
-using IAM roles and OIDC temporary credentials. Boto3 will make authenticated
-inference requests. Pytest will test local behavior and mocked dependency failures.
+The solution uses SageMaker Pipelines, Model Registry,
+Serverless Inference, Amazon S3 and GitHub Actions with
+OIDC temporary AWS credentials.
+
+## Documentation
+
+- [System architecture](docs/architecture.md)
+- [Technical decision note](docs/technical-decision.md)
+- [Dataset design](docs/dataset.md)
+- [SageMaker pipeline](docs/aws-phase4.md)
+- [Deployment and rollback](docs/aws-phase6.md)
+- [Verification evidence](docs/evidence/README.md)
+- [Project roadmap](PLANNING.md)
 
 ## Local setup
 
@@ -50,7 +61,7 @@ git diff --check
 ```
 
 Requirements pin Scikit-learn, Joblib, their dependencies and Pytest for Python
-3.11.9. AWS SDK and validation packages will be added when their phases begin.
+3.11.9. AWS SDK and Pydantic validation packages are also pinned.
 Pytest 9.0.3 supports Python 3.11 according to its
 [PyPI metadata](https://pypi.org/project/pytest/9.0.3/); installation and `pip check`
 provide local compatibility checks. AWS CLI is optional for local development and no AWS
@@ -136,30 +147,30 @@ The baseline always predicts the most frequent training class (a deterministic
 tie on this balanced data). Its gate command is expected to exit 1 and print
 `Registration blocked`. Actual metrics and test output are in the
 [evidence index](docs/evidence/README.md). These are local eligibility checks;
-SageMaker registration is not implemented yet. Training and evaluation accept
+Cloud registration is implemented through SageMaker Pipelines. Training and evaluation accept
 explicit input/output paths (`--help`) for reuse in future SageMaker steps.
 
 Actual results: validation accuracy **85.56%**, macro F1 **85.39%** (gate passes);
 held-out test accuracy **73.33%**, macro F1 **73.40%**. The lower test scores show
 limited generalisation despite validation eligibility. No tuning or dataset changes
 followed test evaluation. Baseline: **33.33%** accuracy, **16.67%** macro F1 (blocked).
-All **52 tests passed**, including seven new model/gate cases.
+At Phase 3, 52 tests passed. The final suite contains 97 passing tests.
 
 ## Repository layout
 
 Phase 4 setup and execution commands: [SageMaker pipeline](docs/aws-phase4.md).
 The builder reuses existing code and requires no additional Python packages.
-Two local adapter/gate checks passed; live pipeline results are still pending.
+The live pipeline completed successfully and registered model version 1.
 
 ```text
 src/review_analysis/   Data preparation, training, evaluation and inference
 tests/                Data quality, reproducibility and essential model/gate tests
 data/raw/             Version-controlled synthetic CSV and family manifest
 data/processed/       Ignored generated splits
-configs/              Authored scenario bank; pipeline configuration comes later
+configs/              Dataset, pipeline, IAM, deployment and Bedrock configuration
 pipelines/            SageMaker definition builder and thin job adapter
-scripts/              Future local, deployment and verification commands
-.github/workflows/    Future CI and separate deployment workflows
+scripts/              Deployment, verification and cleanup commands
+.github/workflows/    Automated model deployment and verification
 docs/dataset.md        Data design, label policy and limitations
 docs/evidence/        Evidence index, dataset report and actual test output
 artifacts/            Ignored generated models and evaluation outputs
@@ -176,7 +187,7 @@ requirements.txt      Phase-specific pinned direct dependencies
 - Complete local development and tests before provisioning. Explicit user
   confirmation is required before creating billable AWS resources.
 - Before cloud work, verify region/service/model availability, quotas and SDK /
-  SageMaker container compatibility. These checks have not happened yet.
+  SageMaker container compatibility. These checks were completed before live cloud execution.
 - Keep infrastructure minimal; no frontend, databases, Kubernetes, ECS or API Gateway.
 - Future resource instructions must include cleanup steps. Phase 1 creates only
   local files and an ignored virtual environment. Phase 2 also produces local data;
@@ -185,9 +196,8 @@ requirements.txt      Phase-specific pinned direct dependencies
 ## Submission and evidence
 
 [Evidence index](docs/evidence/README.md) records actual checks and remaining
-evidence. Architecture, AWS setup, rollback/cleanup instructions, the one-page
-technical decision note and a demonstration video of at most five minutes are
-pending. Do not treat planned behavior as demonstrated behavior.
+evidence. Architecture, AWS setup, rollback instructions and the technical decision
+note are documented. The demonstration video and final AWS cleanup are pending. Do not treat planned behavior as demonstrated behavior.
 
 Original contributions so far: project-specific planning, scaffolding, authored
 synthetic scenarios, data/model utilities and tests prepared with Codex assistance for
@@ -197,3 +207,72 @@ its source, license and adaptations separately from original contributions.
 The model uses the public APIs of [Scikit-learn](https://pypi.org/project/scikit-learn/1.7.2/)
 and [Joblib](https://pypi.org/project/joblib/1.5.3/) (BSD-3-Clause); no external
 application code was copied.
+
+## Deploy and verify the approved cloud model
+
+Prerequisites:
+
+- Python 3.11 and installed project dependencies.
+- Authenticated AWS CLI and GitHub CLI.
+- Approved SageMaker model package.
+- Configured GitHub OIDC deployment role.
+- Published Bedrock Guardrail and available Nova Micro model.
+
+Trigger the deployment workflow:
+
+```sh
+gh workflow run deploy-model.yml --ref main -f model_version=1
+gh run list --workflow deploy-model.yml --limit 3
+```
+
+Monitor the selected workflow run:
+
+```sh
+gh run watch RUN_ID --exit-status
+```
+
+Replace RUN_ID with the actual workflow run ID.
+
+The workflow deploys the approved model, verifies authenticated
+inference, tests the integrated application and automatically
+deletes temporary endpoint resources.
+
+## Run the interactive application
+
+An active SageMaker endpoint is required.
+
+```sh
+PYTHONPATH=src .venv/bin/python -m review_analysis.cli \
+  --endpoint ENDPOINT_NAME \
+  --profile ai-assignment
+```
+
+Replace ENDPOINT_NAME with an actual active endpoint name.
+
+Example synthetic input:
+
+    The battery stopped working after two hours.
+
+The application returns sentiment, a summary and improvement
+recommendations as structured JSON.
+
+If Bedrock fails or its output is blocked or invalid, the
+application returns sentiment without generated insights.
+If SageMaker fails, the application returns a controlled error.
+
+The automated workflow invokes the same application service
+and deletes its endpoint after testing. The interactive CLI
+requires a separate bounded demonstration session with cleanup.
+
+## Final verification
+
+- [97 passing local tests](docs/evidence/final-pytest.txt)
+- [Dependency verification](docs/evidence/final-dependencies.txt)
+- [Successful application response](docs/evidence/final/application-success.json)
+- [Safe partial response](docs/evidence/final/application-safety.json)
+- [Model provenance](docs/evidence/final/manifest.json)
+- [Endpoint cleanup evidence](docs/evidence/final/cleanup.json)
+
+The AWS Free plan is time-limited. Verify account availability
+before attempting another cloud execution. Do not upgrade the
+account or leave inference endpoints running unnecessarily.

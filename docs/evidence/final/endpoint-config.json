@@ -1,0 +1,21 @@
+{
+    "EndpointConfigName": "review-sentiment-config-1-52327365617-1",
+    "EndpointConfigArn": "arn:aws:sagemaker:us-east-1:362223162420:endpoint-config/review-sentiment-config-1-52327365617-1",
+    "ProductionVariants": [
+        {
+            "VariantName": "AllTraffic",
+            "ModelName": "review-sentiment-model-1-52327365617-1",
+            "InitialVariantWeight": 1.0,
+            "ServerlessConfig": {
+                "MemorySizeInMB": 2048,
+                "MaxConcurrency": 1
+            },
+            "VolumeSizeInGB": 5
+        }
+    ],
+    "CreationTime": "2026-12-28T15:35:58.698000+00:00",
+    "EnableNetworkIsolation": false,
+    "MetricsConfig": {
+        "EnableDetailedObservability": true
+    }
+}

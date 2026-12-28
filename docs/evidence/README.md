@@ -188,3 +188,112 @@ Date: 2026-12-28
 - Independent endpoint listing returned an empty list.
 - Raw evidence downloaded locally under evidence/phase6/.
 - Raw logs require sensitive-information review before publication.
+
+## Final verification - 2026-12-28
+
+This section supersedes earlier pending implementation statuses.
+
+### Cloud ML pipeline
+
+- Pipeline: review-analysis
+- Execution ID: umen71mwt2kn
+- Preprocessing, training, evaluation, validation gate and registration succeeded.
+- Cloud validation accuracy: 85.56%.
+- Cloud validation macro F1: 85.39%.
+- Registered model: review-sentiment version 1.
+- Manual model approval completed.
+
+### Automated deployment
+
+Successful GitHub Actions run:
+
+https://github.com/tharunit26-lab/ai-customer-feedback-analysis/actions/runs/52327365617
+
+- GitHub OIDC authentication succeeded.
+- Approved model verification succeeded.
+- Model bytes preserved during deployment repackaging.
+- Serverless endpoint deployment succeeded.
+- Positive, Negative and Neutral inference tests passed.
+- Unsigned inference was rejected.
+- Integrated application and safety tests passed.
+- Automatic resource cleanup succeeded.
+
+### Final evidence files
+
+| Evidence | File |
+|---|---|
+| Local test suite | [97 passing tests](final-pytest.txt) |
+| Dependency verification | [Dependency check](final-dependencies.txt) |
+| Model provenance | [Deployment manifest](final/manifest.json) |
+| Deployed model | [Model description](final/model.json) |
+| Endpoint configuration | [Configuration](final/endpoint-config.json) |
+| Endpoint health | [Endpoint description](final/endpoint.json) |
+| Positive prediction | [Positive](final/Positive.json) |
+| Negative prediction | [Negative](final/Negative.json) |
+| Neutral prediction | [Neutral](final/Neutral.json) |
+| Integrated application | [Successful response](final/application-success.json) |
+| Safe failure handling | [Partial response](final/application-safety.json) |
+| Resource cleanup | [Empty endpoint list](final/cleanup.json) |
+
+## Assessment criteria mapping
+
+| Criterion | Marks | Implementation and evidence |
+|---|---:|---|
+| A1 - ML pipeline | 10 | SageMaker pipeline and cloud execution record |
+| A2 - Evaluation gate | 10 | Accuracy and macro F1 thresholds; rejected local baseline |
+| A3 - Model registry | 10 | Registered version 1 and manual approval |
+| A4 - CI/CD deployment | 10 | GitHub Actions, OIDC and approval verification |
+| A5 - Authenticated inference | 7 | Signed inference, unsigned rejection and model provenance |
+| A6 - Rollback | 3 | Documented previous-version redeployment procedure |
+| B1 - Foundation model | 10 | Live Nova Micro integration and successful application response |
+| B2 - Output validation | 8 | Pydantic schema and invalid-response tests |
+| B3 - PII protection | 8 | Sanitization implementation and synthetic PII tests |
+| B4 - AI safety | 8 | Published Bedrock Guardrail and safety verification |
+| B5 - Dependency failures | 6 | Mocked dependency failures and safe application responses |
+| C1 - Architecture | 3 | Architecture diagrams and technology decisions |
+| C2 - Repository and instructions | 3 | README, source code, configuration and synthetic dataset |
+| C3 - Demonstration and evidence | 4 | Verification evidence collected; video pending |
+| Total | 100 | Assessment coverage, not awarded marks |
+
+## Limitations and remaining evidence
+
+- Local held-out accuracy is 73.33%; macro F1 is 73.40%.
+- Synthetic data does not establish production performance.
+- Regex sanitization does not detect every type of PII.
+- Standalone live Guardrail testing blocked a prompt attack.
+- Integrated safety testing withheld insights, but did not
+  independently record the exact rejection cause.
+- Unapproved deployment rejection is implemented; a separate
+  live negative deployment run has not been recorded.
+- Rollback is documented but was not executed live.
+- Interactive CLI demonstration video remains pending.
+- Raw workflow logs are retained locally and excluded from Git.
+- Additional pipeline and registry API evidence should be
+  captured before final AWS resource cleanup.
+
+## Supporting documentation
+
+- [Architecture](../architecture.md)
+- [Technical decision note](../technical-decision.md)
+- [Cloud pipeline](../aws-phase4.md)
+- [Deployment and rollback](../aws-phase6.md)
+- [Project README](../../README.md)
+
+
+## Final AWS API evidence
+
+Captured on 2026-12-28 using read-only AWS API calls.
+
+| Evidence | Verified result |
+|---|---|
+| [Pipeline execution](final/pipeline-execution.json) | Succeeded |
+| [Pipeline steps](final/pipeline-steps.json) | All five steps succeeded |
+| [Model registry](final/model-registry.json) | Version 1, Completed, Approved |
+| [Model versions](final/model-versions.json) | Registered model inventory |
+| [Bedrock Guardrail](final/guardrail.json) | Version 1, READY |
+
+All 15 final JSON evidence files passed a basic credential
+pattern scan. This is not a comprehensive secret audit.
+
+The previously pending pipeline and registry evidence
+collection is now complete.

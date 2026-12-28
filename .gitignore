@@ -36,3 +36,6 @@ artifacts/*
 .DS_Store
 .idea/
 .vscode/
+
+# Raw execution evidence retained locally
+/evidence/

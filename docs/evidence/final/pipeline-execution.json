@@ -1,0 +1,21 @@
+{
+    "PipelineArn": "arn:aws:sagemaker:us-east-1:362223162420:pipeline/review-analysis",
+    "PipelineExecutionArn": "arn:aws:sagemaker:us-east-1:362223162420:pipeline/review-analysis/execution/umen71mwt2kn",
+    "PipelineExecutionDisplayName": "execution-1798464887053",
+    "PipelineExecutionStatus": "Succeeded",
+    "CreationTime": "2026-12-28T19:04:46.998000+05:30",
+    "LastModifiedTime": "2026-12-28T19:15:59.518000+05:30",
+    "CreatedBy": {
+        "IamIdentity": {
+            "Arn": "arn:aws:iam::362223162420:root",
+            "PrincipalId": "362223162420"
+        }
+    },
+    "LastModifiedBy": {
+        "IamIdentity": {
+            "Arn": "arn:aws:iam::362223162420:root",
+            "PrincipalId": "362223162420"
+        }
+    },
+    "PipelineVersionId": 2
+}

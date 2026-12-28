@@ -1,0 +1,57 @@
+{
+    "ModelPackageGroupName": "review-sentiment",
+    "ModelPackageVersion": 1,
+    "ModelPackageRegistrationType": "Registered",
+    "ModelPackageArn": "arn:aws:sagemaker:us-east-1:362223162420:model-package/review-sentiment/1",
+    "ModelPackageDescription": "Validation-gated synthetic-review prototype; local held-out accuracy 73.33%, macro F1 73.40%.",
+    "CreationTime": "2026-12-28T19:15:59.019000+05:30",
+    "InferenceSpecification": {
+        "Containers": [
+            {
+                "Image": "683313688378.dkr.ecr.us-east-1.amazonaws.com/sagemaker-scikit-learn@sha256:b77026dc1972b759579139314c03482103809a80fa52e2ee696c52e1270a626d",
+                "ImageDigest": "sha256:b77026dc1972b759579139314c03482103809a80fa52e2ee696c52e1270a626d",
+                "ModelDataUrl": "s3://ai-review-analysis-362223162420-us-east-1/review-analysis/runs/umen71mwt2kn/Train/model/model.tar.gz",
+                "ModelDataETag": "5b6a96246ffc503419584dd7707242d7",
+                "IsCheckpoint": false
+            }
+        ],
+        "SupportedContentTypes": [
+            "application/json"
+        ],
+        "SupportedResponseMIMETypes": [
+            "application/json"
+        ]
+    },
+    "ModelPackageStatus": "Completed",
+    "ModelPackageStatusDetails": {
+        "ValidationStatuses": [],
+        "ImageScanStatuses": []
+    },
+    "CertifyForMarketplace": false,
+    "ModelApprovalStatus": "Approved",
+    "CreatedBy": {
+        "IamIdentity": {
+            "Arn": "arn:aws:sts::362223162420:assumed-role/ReviewAnalysisSageMakerRole/sagemaker-pipeline-umen71mwt2kn-Register",
+            "PrincipalId": "AROAVIVRO2Q2GSUYQ2JKX:sagemaker-pipeline-umen71mwt2kn-Register"
+        }
+    },
+    "MetadataProperties": {
+        "GeneratedBy": "arn:aws:sagemaker:us-east-1:362223162420:pipeline/review-analysis/execution/umen71mwt2kn"
+    },
+    "ModelMetrics": {
+        "ModelQuality": {
+            "Statistics": {
+                "ContentType": "application/json",
+                "S3Uri": "s3://ai-review-analysis-362223162420-us-east-1/review-analysis/runs/umen71mwt2kn/Evaluate/evaluation/validation.json"
+            }
+        }
+    },
+    "LastModifiedTime": "2026-12-28T19:18:04.458000+05:30",
+    "LastModifiedBy": {
+        "IamIdentity": {
+            "Arn": "arn:aws:iam::362223162420:root",
+            "PrincipalId": "362223162420"
+        }
+    },
+    "ApprovalDescription": "Validation gate passed. Approved for academic demonstration only due to limited held-out test performance."
+}

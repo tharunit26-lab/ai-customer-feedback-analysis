@@ -1,0 +1,30 @@
+{
+    "EndpointName": "review-sentiment-endpoint-1-52327365617-1",
+    "EndpointArn": "arn:aws:sagemaker:us-east-1:362223162420:endpoint/review-sentiment-endpoint-1-52327365617-1",
+    "EndpointConfigName": "review-sentiment-config-1-52327365617-1",
+    "ProductionVariants": [
+        {
+            "VariantName": "AllTraffic",
+            "DeployedImages": [
+                {
+                    "SpecifiedImage": "683313688378.dkr.ecr.us-east-1.amazonaws.com/sagemaker-scikit-learn@sha256:b77026dc1972b759579139314c03482103809a80fa52e2ee696c52e1270a626d",
+                    "ResolvedImage": "683313688378.dkr.ecr.us-east-1.amazonaws.com/sagemaker-scikit-learn@sha256:b77026dc1972b759579139314c03482103809a80fa52e2ee696c52e1270a626d",
+                    "ResolutionTime": "2026-12-28T15:36:00.430000+00:00"
+                }
+            ],
+            "CurrentWeight": 1.0,
+            "DesiredWeight": 1.0,
+            "CurrentInstanceCount": 0,
+            "CurrentServerlessConfig": {
+                "MemorySizeInMB": 2048,
+                "MaxConcurrency": 1
+            }
+        }
+    ],
+    "EndpointStatus": "InService",
+    "CreationTime": "2026-12-28T15:35:59.983000+00:00",
+    "LastModifiedTime": "2026-12-28T15:37:37.092000+00:00",
+    "MetricsConfig": {
+        "EnableDetailedObservability": true
+    }
+}

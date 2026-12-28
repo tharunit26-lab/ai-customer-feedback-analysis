@@ -1,0 +1,9 @@
+{
+  "model_version": "1",
+  "model_package_arn": "arn:aws:sagemaker:us-east-1:362223162420:model-package/review-sentiment/1",
+  "original_model_uri": "s3://ai-review-analysis-362223162420-us-east-1/review-analysis/runs/umen71mwt2kn/Train/model/model.tar.gz",
+  "image": "683313688378.dkr.ecr.us-east-1.amazonaws.com/sagemaker-scikit-learn@sha256:b77026dc1972b759579139314c03482103809a80fa52e2ee696c52e1270a626d",
+  "model_sha256": "b3c8b34f1ae0ea6e93b0a5a3703a5d7843bbe4990e4d6dea5b645c8e7a4b4766",
+  "deployment_package": "artifacts/deployment/v1/model.tar.gz",
+  "deployment_sha256": "606c61527fcfb754503a4e4eea3980294152a79f3247c89ea0f5ed909c1f31dc"
+}

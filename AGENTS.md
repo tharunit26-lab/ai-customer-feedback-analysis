@@ -157,3 +157,53 @@ This section supersedes earlier phase and authorization status notes.
 - Stay on AWS Free plan. No upgrade, additional quota requests,
   out-of-pocket spending or idle endpoints.
 - Use only the personal ai-assignment AWS profile.
+
+## Latest handover - 2026-12-28
+
+This section supersedes earlier implementation handovers.
+
+Phases 1-8 are complete and verified.
+Phase 9 documentation and submission work is in progress.
+
+Read these files before continuing:
+
+- README.md
+- PLANNING.md
+- docs/architecture.md
+- docs/technical-decision.md
+- docs/evidence/README.md
+
+### Current verified state
+
+- AWS account: 362223162420
+- AWS profile: ai-assignment
+- AWS region: us-east-1
+- Account plan: AWS Free plan
+- Pipeline: review-analysis
+- Approved model: review-sentiment version 1
+- Foundation model: amazon.nova-micro-v1:0
+- Guardrail: eqht6z98oojm, version 1
+- Local test suite: 97 passing tests
+- No active SageMaker endpoints after integration testing.
+
+Successful integrated workflow:
+
+https://github.com/tharunit26-lab/ai-customer-feedback-analysis/actions/runs/52327365617
+
+### Instructions for continuation
+
+- Do not repeat completed implementation phases.
+- Do not retrain the model unnecessarily.
+- Do not request additional AWS quotas.
+- Do not upgrade the AWS account plan.
+- Never use company AWS accounts or company data.
+- Use synthetic reviews for demonstration.
+- Preserve verified evidence and model provenance.
+- Keep any demonstration endpoint temporary.
+- Delete temporary resources immediately after demonstration.
+- Never commit credentials or unreviewed raw execution logs.
+- Do not claim live rollback or interactive CLI success
+  until actually demonstrated.
+
+Remaining tasks are demonstration preparation, final repository
+review, video recording and AWS resource cleanup.

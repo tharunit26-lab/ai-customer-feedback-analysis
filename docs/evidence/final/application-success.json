@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "sentiment": "Negative",
+  "insights": {
+    "summary": "The battery stopped working after two hours.",
+    "recommendations": [
+      "Improve battery longevity.",
+      "Provide a longer warranty period.",
+      "Include a replacement battery option."
+    ]
+  }
+}

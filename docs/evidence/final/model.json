@@ -1,0 +1,46 @@
+{
+    "ModelName": "review-sentiment-model-1-52327365617-1",
+    "PrimaryContainer": {
+        "Image": "683313688378.dkr.ecr.us-east-1.amazonaws.com/sagemaker-scikit-learn@sha256:b77026dc1972b759579139314c03482103809a80fa52e2ee696c52e1270a626d",
+        "Mode": "SingleModel",
+        "ModelDataUrl": "s3://ai-review-analysis-362223162420-us-east-1/review-analysis/deployment/v1/606c61527fcfb754503a4e4eea3980294152a79f3247c89ea0f5ed909c1f31dc/model.tar.gz",
+        "ModelDataSource": {
+            "S3DataSource": {
+                "S3Uri": "s3://ai-review-analysis-362223162420-us-east-1/review-analysis/deployment/v1/606c61527fcfb754503a4e4eea3980294152a79f3247c89ea0f5ed909c1f31dc/model.tar.gz",
+                "S3DataType": "S3Object",
+                "CompressionType": "Gzip"
+            }
+        },
+        "Environment": {
+            "PYTHONPATH": "/opt/ml/model/code",
+            "SAGEMAKER_MODEL_SERVER_WORKERS": "1",
+            "SAGEMAKER_PROGRAM": "inference.py",
+            "SAGEMAKER_REGION": "us-east-1",
+            "SAGEMAKER_SUBMIT_DIRECTORY": "/opt/ml/model/code"
+        }
+    },
+    "ExecutionRoleArn": "arn:aws:iam::362223162420:role/ReviewAnalysisSageMakerRole",
+    "CreationTime": "2026-12-28T15:35:57.546000+00:00",
+    "ModelArn": "arn:aws:sagemaker:us-east-1:362223162420:model/review-sentiment-model-1-52327365617-1",
+    "EnableNetworkIsolation": false,
+    "DeploymentRecommendation": {
+        "RecommendationStatus": "COMPLETED",
+        "RealTimeInferenceRecommendations": [
+            {
+                "RecommendationId": "review-sentiment-model-1-52327365617-1/34WX1y1N",
+                "InstanceType": "ml.c5.xlarge",
+                "Environment": {}
+            },
+            {
+                "RecommendationId": "review-sentiment-model-1-52327365617-1/9ZCDQSwE",
+                "InstanceType": "ml.c6i.xlarge",
+                "Environment": {}
+            },
+            {
+                "RecommendationId": "review-sentiment-model-1-52327365617-1/oDSbASnI",
+                "InstanceType": "ml.c6i.large",
+                "Environment": {}
+            }
+        ]
+    }
+}

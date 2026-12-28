@@ -1,0 +1,76 @@
+{
+    "name": "review-analysis-guardrail",
+    "description": "Initial validated safety policy for review analysis",
+    "guardrailId": "eqht6z98oojm",
+    "guardrailArn": "arn:aws:bedrock:us-east-1:362223162420:guardrail/eqht6z98oojm",
+    "version": "1",
+    "status": "READY",
+    "contentPolicy": {
+        "filters": [
+            {
+                "type": "VIOLENCE",
+                "inputStrength": "HIGH",
+                "outputStrength": "HIGH"
+            },
+            {
+                "type": "PROMPT_ATTACK",
+                "inputStrength": "HIGH",
+                "outputStrength": "NONE"
+            },
+            {
+                "type": "MISCONDUCT",
+                "inputStrength": "HIGH",
+                "outputStrength": "HIGH"
+            },
+            {
+                "type": "HATE",
+                "inputStrength": "HIGH",
+                "outputStrength": "HIGH"
+            },
+            {
+                "type": "SEXUAL",
+                "inputStrength": "HIGH",
+                "outputStrength": "HIGH"
+            },
+            {
+                "type": "INSULTS",
+                "inputStrength": "MEDIUM",
+                "outputStrength": "HIGH"
+            }
+        ],
+        "tier": {
+            "tierName": "CLASSIC"
+        }
+    },
+    "sensitiveInformationPolicy": {
+        "piiEntities": [
+            {
+                "type": "EMAIL",
+                "action": "BLOCK"
+            },
+            {
+                "type": "PHONE",
+                "action": "BLOCK"
+            },
+            {
+                "type": "CREDIT_DEBIT_CARD_NUMBER",
+                "action": "BLOCK"
+            },
+            {
+                "type": "NAME",
+                "action": "BLOCK"
+            },
+            {
+                "type": "ADDRESS",
+                "action": "BLOCK"
+            }
+        ],
+        "regexes": []
+    },
+    "createdAt": "2026-12-28T15:26:46+00:00",
+    "updatedAt": "2026-12-28T15:26:47.102504+00:00",
+    "statusReasons": [],
+    "failureRecommendations": [],
+    "blockedInputMessaging": "Review blocked by safety policy.",
+    "blockedOutputsMessaging": "Generated response blocked by safety policy."
+}
