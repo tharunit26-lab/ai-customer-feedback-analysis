@@ -1,0 +1,49 @@
+{
+  "name": "review-analysis-guardrail",
+  "description": "Safety controls for retail product review analysis",
+  "blockedInputMessaging": "Review blocked by safety policy.",
+  "blockedOutputsMessaging": "Generated response blocked by safety policy.",
+  "contentPolicyConfig": {
+    "filtersConfig": [
+      {
+        "type": "HATE",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH"
+      },
+      {
+        "type": "INSULTS",
+        "inputStrength": "MEDIUM",
+        "outputStrength": "HIGH"
+      },
+      {
+        "type": "SEXUAL",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH"
+      },
+      {
+        "type": "VIOLENCE",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH"
+      },
+      {
+        "type": "MISCONDUCT",
+        "inputStrength": "HIGH",
+        "outputStrength": "HIGH"
+      },
+      {
+        "type": "PROMPT_ATTACK",
+        "inputStrength": "HIGH",
+        "outputStrength": "NONE"
+      }
+    ]
+  },
+  "sensitiveInformationPolicyConfig": {
+    "piiEntitiesConfig": [
+      {"type": "EMAIL", "action": "BLOCK"},
+      {"type": "PHONE", "action": "BLOCK"},
+      {"type": "CREDIT_DEBIT_CARD_NUMBER", "action": "BLOCK"},
+      {"type": "NAME", "action": "BLOCK"},
+      {"type": "ADDRESS", "action": "BLOCK"}
+    ]
+  }
+}

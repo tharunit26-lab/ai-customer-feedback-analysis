@@ -1,0 +1,6 @@
+{
+  "region": "us-east-1",
+  "modelId": "amazon.nova-micro-v1:0",
+  "guardrailIdentifier": "eqht6z98oojm",
+  "guardrailVersion": "1"
+}
