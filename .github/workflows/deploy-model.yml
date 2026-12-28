@@ -80,3 +80,32 @@ jobs:
           name: deployment-manifest-v${{ inputs.model_version }}
           path: artifacts/deployment/v${{ inputs.model_version }}/manifest.json
           retention-days: 7
+
+      - name: Deploy serverless endpoint
+        id: deploy
+        env:
+          MODEL_VERSION: ${{ inputs.model_version }}
+        run: |
+          bash scripts/deploy_endpoint.sh "$MODEL_VERSION"
+
+      - name: Test authenticated inference
+        env:
+          MODEL_VERSION: ${{ inputs.model_version }}
+        run: |
+          bash scripts/test_endpoint.sh "$MODEL_VERSION"
+
+      - name: Clean up AWS resources
+        if: ${{ always() && steps.deploy.outcome != 'skipped' }}
+        env:
+          MODEL_VERSION: ${{ inputs.model_version }}
+        run: |
+          bash scripts/cleanup_endpoint.sh "$MODEL_VERSION"
+
+      - name: Upload inference evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: inference-evidence-v${{ inputs.model_version }}
+          path: artifacts/deployment/v${{ inputs.model_version }}/evidence/
+          if-no-files-found: warn
+          retention-days: 7
