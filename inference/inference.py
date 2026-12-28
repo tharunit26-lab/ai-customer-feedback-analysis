@@ -31,4 +31,4 @@ def output_fn(prediction, accept):
     if accept != "application/json":
         raise ValueError("Unsupported response type")
 
-    return json.dumps(prediction)
+    return json.dumps(prediction), accept

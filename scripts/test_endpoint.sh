@@ -79,3 +79,25 @@ invoke "The battery stopped working after two hours" "Negative"
 invoke "The package contains two cables" "Neutral"
 
 echo "All authenticated inference tests passed."
+
+echo "Testing unauthenticated access..."
+
+if aws sagemaker-runtime invoke-endpoint \
+  --endpoint-name "$ENDPOINT" \
+  --content-type application/json \
+  --cli-binary-format raw-in-base64-out \
+  --body '{"review":"Excellent product"}' \
+  --no-sign-request \
+  "$WORK/evidence/unsigned-response.json" \
+  > "$WORK/evidence/unauthenticated-test.log" 2>&1; then
+
+  echo "SECURITY FAILURE: Unauthenticated request succeeded."
+  exit 1
+fi
+
+cat "$WORK/evidence/unauthenticated-test.log"
+
+grep -Ei 'MissingAuthenticationToken|AccessDenied|Unauthorized|UnrecognizedClient|Forbidden|InvalidSignature' \
+  "$WORK/evidence/unauthenticated-test.log"
+
+echo "Unauthenticated access correctly rejected."
