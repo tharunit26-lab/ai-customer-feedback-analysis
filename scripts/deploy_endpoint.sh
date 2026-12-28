@@ -51,6 +51,8 @@ CONTAINER=$(jq -n \
     ModelDataUrl: $uri,
     Environment: {
       SAGEMAKER_PROGRAM: "inference.py",
+      PYTHONPATH: "/opt/ml/model/code",
+      SAGEMAKER_MODEL_SERVER_WORKERS: "1",
       SAGEMAKER_SUBMIT_DIRECTORY: "/opt/ml/model/code",
       SAGEMAKER_REGION: $region
     }
