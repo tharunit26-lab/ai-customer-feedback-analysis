@@ -10,7 +10,7 @@
       "Condition": {
         "StringEquals": {
           "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-          "token.actions.githubusercontent.com:sub": "repo:tharunit26-lab/ai-customer-feedback-analysis:ref:refs/heads/main"
+          "token.actions.githubusercontent.com:sub": "repo:tharunit26-lab@374039742/ai-customer-feedback-analysis@1513313945:ref:refs/heads/main"
         }
       }
     }
