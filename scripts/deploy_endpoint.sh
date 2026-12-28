@@ -85,7 +85,19 @@ aws sagemaker create-endpoint \
   --endpoint-config-name "$CONFIG"
 
 echo "Waiting for endpoint..."
-aws sagemaker wait endpoint-in-service \
-  --endpoint-name "$ENDPOINT"
+if ! aws sagemaker wait endpoint-in-service \
+  --endpoint-name "$ENDPOINT"; then
+
+  echo "Endpoint deployment failed. Collecting diagnostics..."
+
+  EVIDENCE="artifacts/deployment/v${VERSION}/evidence"
+  mkdir -p "$EVIDENCE"
+
+  aws sagemaker describe-endpoint \
+    --endpoint-name "$ENDPOINT" \
+    | tee "$EVIDENCE/deployment-failure.json"
+
+  exit 1
+fi
 
 echo "Endpoint deployment successful: $ENDPOINT"
